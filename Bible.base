@@ -1,0 +1,60 @@
+filters:
+  and:
+    - file.ext == "md"
+    - type
+views:
+  - type: table
+    name: Everything
+    groupBy:
+      property: type
+      direction: ASC
+    order:
+      - file.name
+      - aliases
+      - place
+      - context
+      - combos
+  - type: table
+    name: Algorithms
+    filters:
+      and:
+        - type == "algorithm"
+    order:
+      - file.name
+      - aliases
+      - place
+      - context
+  - type: table
+    name: Techniques
+    filters:
+      and:
+        - type == "technique"
+    order:
+      - file.name
+      - aliases
+      - place
+      - context
+  - type: table
+    name: Recipes
+    filters:
+      and:
+        - type == "recipe"
+    order:
+      - file.name
+      - place
+      - context
+  - type: table
+    name: Routes
+    filters:
+      and:
+        - place.contains("route")
+    order:
+      - file.name
+      - type
+      - context
+  - type: cards
+    name: Cards
+    order:
+      - file.name
+      - type
+      - place
