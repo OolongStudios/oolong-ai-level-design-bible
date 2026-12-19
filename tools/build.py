@@ -18,6 +18,7 @@ TYPE_TITLE = {"recipe": "Recipes", "technique": "Techniques", "algorithm": "Algo
               "game-example": "Game Examples",
               "game-layout-data": "Game Layout Data", "reference": "References"}
 NEEDS_SETTINGS = {"algorithm", "recipe"}
+NEEDS_LINK = {"reference", "game-layout-data"}
 
 
 def read_tags():
@@ -96,6 +97,8 @@ def main():
             lines = [l for l in note["body"].splitlines() if l.strip()]
             if not lines or lines[0].startswith("**"):
                 errors.append(f"{rel}: first line must be the one-line definition")
+            if note["type"] in NEEDS_LINK and not re.search(r"https?://", note["body"]):
+                errors.append(f"{rel}: {note['type']} notes need a link (https://...)")
             if note["type"] in NEEDS_SETTINGS and "**Settings:**" not in note["body"]:
                 errors.append(f"{rel}: {note['type']} notes need a **Settings:** line")
             notes.append(note)
