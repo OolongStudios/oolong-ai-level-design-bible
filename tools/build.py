@@ -12,10 +12,11 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT.parent / (ROOT.name + "_build")   # outside the vault, never edited by hand
-NOTE_FOLDERS = ["Recipes", "Techniques", "Algorithms", "Game Examples", "References"]
-TYPE_ORDER = ["recipe", "technique", "algorithm", "game-example", "reference"]
+NOTE_FOLDERS = ["Recipes", "Techniques", "Algorithms", "Game Examples", "Game Layout Data", "References"]
+TYPE_ORDER = ["recipe", "technique", "algorithm", "game-example", "game-layout-data", "reference"]
 TYPE_TITLE = {"recipe": "Recipes", "technique": "Techniques", "algorithm": "Algorithms",
-              "game-example": "Game Examples", "reference": "References"}
+              "game-example": "Game Examples",
+              "game-layout-data": "Game Layout Data", "reference": "References"}
 NEEDS_SETTINGS = {"algorithm", "recipe"}
 
 

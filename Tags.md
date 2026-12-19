@@ -9,6 +9,7 @@ The allowed values for each property. To add one, add a row here, then use it in
 | `algorithm` | A named procedural method |
 | `technique` | Something a level designer does or knows: a layout move, a progression trick, a design idea |
 | `game-example` | A real game or level to point at ("make it like X") |
+| `game-layout-data` | A dataset of real or generated level layouts (tile grids, maps, room graphs) |
 | `reference` | A resource to consult: a generator, tool, site, book, big doc or PDF |
 | `recipe` | A tested combo for a job |
 

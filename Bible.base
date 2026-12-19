@@ -52,6 +52,24 @@ views:
       - file.name
       - type
       - context
+  - type: table
+    name: References
+    filters:
+      and:
+        - type == "reference"
+    order:
+      - file.name
+      - aliases
+      - place
+  - type: table
+    name: Game Layout Data
+    filters:
+      and:
+        - type == "game-layout-data"
+    order:
+      - file.name
+      - aliases
+      - place
   - type: cards
     name: Cards
     order:

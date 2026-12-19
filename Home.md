@@ -1,6 +1,6 @@
 # Level Design Bible
 
-A vocabulary of named level design terms (algorithms, techniques, game examples, references) for AIs that build levels, world maps, dungeons and so on. The AI already knows most of these terms. Each note pins down what the term means and which settings to use, so the AI applies the real method and doesn't improvise.
+A vocabulary of named level design terms (algorithms, techniques, game examples, game layout data, references) for AIs that build levels, world maps, dungeons and so on. The AI already knows most of these terms. Each note pins down what the term means and which settings to use, so the AI applies the real method and doesn't improvise.
 
 Engine-agnostic.
 
@@ -29,6 +29,7 @@ Make <what> for my game:
 | `Algorithms/` | Named procedural methods, with Settings, and pseudocode for the tricky ones |
 | `Techniques/` | Things a level designer does or knows: routes, hubs, loops, gates (named "… Gate"), reveals, pacing, design ideas |
 | `Game Examples/` | Real games and levels to point at ("make it like X") |
+| `Game Layout Data/` | Datasets of actual level layouts: tile grids, maps, room graphs |
 | `References/` | Resources to consult: generators, tools, sites, books, big docs and PDFs |
 | `Recipes/` | Tested combos for a job |
 | `_Templates/` | The blank note template |
@@ -38,7 +39,7 @@ Make <what> for my game:
 
 ```markdown
 ---
-type: algorithm | technique | game-example | reference | recipe
+type: algorithm | technique | game-example | game-layout-data | reference | recipe
 place: [values from Tags]
 context: [values from Tags]
 aliases: [short names]           # optional
