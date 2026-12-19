@@ -1,0 +1,12 @@
+Safari Zone East Rest House
+size: 8x8 steps | tileset: gate
+warps: (2,7) -> SafariZoneEast; (3,7) -> SafariZoneEast
+
+########
+...#####
+....NN..
+.N......
+.....###
+.....#..
+.....#.#
+..DD.#.#

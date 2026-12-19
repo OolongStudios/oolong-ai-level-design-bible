@@ -1,0 +1,13 @@
+Petalburg City Pokemon Center 1F
+size: 14x9 steps | type: indoor
+warps: (7,8) -> PetalburgCity; (6,8) -> PetalburgCity; (1,6) -> PetalburgCity_PokemonCenter_2F
+
+##############
+##############
+....###N##.N..
+..N.######....
+.....N........
+..............
+#D.......N.##.
+...........##.
+#.....DD.....#

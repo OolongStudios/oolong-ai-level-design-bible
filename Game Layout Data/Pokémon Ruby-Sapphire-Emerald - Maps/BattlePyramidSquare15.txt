@@ -1,0 +1,11 @@
+Battle Pyramid Square 15
+size: 8x8 steps | type: indoor
+
+...#..T#
+.#T..#..
+.i.#...#
+.#...#..
+...#..T#
+.#T..#.i
+...#...#
+i#...#..

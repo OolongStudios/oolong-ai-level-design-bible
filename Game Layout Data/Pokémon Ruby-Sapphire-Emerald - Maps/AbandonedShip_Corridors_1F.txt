@@ -1,0 +1,16 @@
+Abandoned Ship Corridors 1F
+size: 18x12 steps | type: underground
+warps: (9,11) -> AbandonedShip_Deck; (8,11) -> AbandonedShip_Deck; (0,11) -> AbandonedShip_Deck; (1,11) -> AbandonedShip_Deck; (11,9) -> AbandonedShip_Rooms_1F; (14,9) -> AbandonedShip_Rooms_1F; (11,3) -> AbandonedShip_Rooms_1F; (14,3) -> AbandonedShip_Rooms_1F; (3,9) -> AbandonedShip_Rooms2_1F; (16,2) -> AbandonedShip_Corridors_B1F; (5,2) -> AbandonedShip_Corridors_B1F; (3,3) -> AbandonedShip_Rooms2_1F
+
+##################
+##################
+.....D###.......D#
+...D...#...D..D...
+#.###..#..######..
+..###..#..######..
+..###..#..######..
+..###..#..######.N
+#.###..#..#.####..
+..#D#..#..#D##D#.#
+.....T.#..........
+DD.....#DD........

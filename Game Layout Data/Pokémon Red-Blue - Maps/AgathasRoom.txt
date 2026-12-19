@@ -1,0 +1,16 @@
+Agathas Room
+size: 10x12 steps | tileset: cemetery
+warps: (4,11) -> BrunosRoom; (5,11) -> BrunosRoom; (4,0) -> LancesRoom; (5,0) -> LancesRoom
+
+####DD####
+..........
+#....T.#.#
+##......#.
+##.#...###
+##....#.##
+.##....#.#
+#.##..#.#.
+##.#...###
+##.#..#.##
+#.##...#.#
+####DD####

@@ -1,0 +1,18 @@
+Battle Frontier Reception Gate
+size: 9x14 steps | type: indoor
+warps: (4,13) -> BattleFrontier_OutsideWest; (4,1) -> BattleFrontier_OutsideWest
+
+#########
+####D####
+.........
+###...###
+N#.....#N
+###.N.###
+.........
+......###
+.##......
+.........
+###...###
+N#.....#N
+###...###
+....D....

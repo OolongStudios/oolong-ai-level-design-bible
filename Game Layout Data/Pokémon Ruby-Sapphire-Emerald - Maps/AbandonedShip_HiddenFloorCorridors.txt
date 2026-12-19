@@ -1,0 +1,15 @@
+Abandoned Ship Hidden Floor Corridors
+size: 13x11 steps | type: underground
+warps: (3,8) -> AbandonedShip_HiddenFloorRooms; (6,8) -> AbandonedShip_HiddenFloorRooms; (9,8) -> AbandonedShip_HiddenFloorRooms; (3,3) -> AbandonedShip_HiddenFloorRooms; (6,3) -> AbandonedShip_HiddenFloorRooms; (9,3) -> AbandonedShip_HiddenFloorRooms
+
+#############
+#############
+.............
+#..D..D..D...
+..#S#####S#.#
+#.#########..
+..#########..
+..#########..
+~~#D##D##D#..
+~~~..........
+~~~..........

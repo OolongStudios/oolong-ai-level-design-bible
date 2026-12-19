@@ -1,0 +1,12 @@
+Verdanturf Town Wandas House
+size: 17x8 steps | type: indoor
+warps: (7,7) -> VerdanturfTown; (8,7) -> VerdanturfTown
+
+#################
+#################
+.......N....#....
+............#..#.
+..N##N......#....
+...##N......#.N..
+.................
+#......DD.......#

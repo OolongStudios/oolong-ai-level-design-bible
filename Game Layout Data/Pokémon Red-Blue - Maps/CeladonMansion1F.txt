@@ -1,0 +1,16 @@
+Celadon Mansion 1F
+size: 8x12 steps | tileset: mansion
+warps: (4,11) -> previous outdoor map; (5,11) -> previous outdoor map; (4,0) -> previous outdoor map; (7,1) -> CeladonMansion2F; (2,1) -> CeladonMansion2F
+
+####D###
+##D..#.D
+######..
+.###.#..
+....N#..
+NN...#..
+##...#..
+##...#..
+.N......
+####S#..
+........
+....DD..

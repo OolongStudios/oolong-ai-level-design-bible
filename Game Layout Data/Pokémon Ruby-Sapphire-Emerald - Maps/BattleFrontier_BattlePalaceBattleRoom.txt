@@ -1,0 +1,14 @@
+Battle Frontier Battle Palace Battle Room
+size: 15x10 steps | type: indoor
+warps: (0,9) -> BattleFrontier_BattlePalaceCorridor; (1,9) -> BattleFrontier_BattlePalaceCorridor
+
+..#..#..#..##.#
+..#..#..#..##N#
+..#..#..#..#...
+~~~~.######~~..
+.N~~#######~~..
+..~~#######~~..
+..~~#######~~..
+..~~.......~~..
+..~~~~~~~~~~~..
+DD~~~~~~~~~~~~~

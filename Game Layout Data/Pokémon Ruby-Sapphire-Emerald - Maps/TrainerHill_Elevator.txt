@@ -1,0 +1,11 @@
+Trainer Hill Elevator
+size: 5x7 steps | type: indoor
+warps: (1,6) -> TrainerHill_Roof; (2,6) -> TrainerHill_Roof
+
+.####
+.####
+.####
+.....
+.....
+.....
+NDD..

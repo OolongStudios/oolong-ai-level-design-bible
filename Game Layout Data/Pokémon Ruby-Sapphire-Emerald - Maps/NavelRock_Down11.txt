@@ -1,0 +1,12 @@
+Navel Rock Down 11
+size: 9x8 steps | type: underground
+warps: (5,5) -> NavelRock_Bottom; (3,3) -> NavelRock_Down10
+
+.........
+.#######.
+.#######.
+.##D..##.
+.##...##.
+.##..D##.
+.#######.
+.#######.

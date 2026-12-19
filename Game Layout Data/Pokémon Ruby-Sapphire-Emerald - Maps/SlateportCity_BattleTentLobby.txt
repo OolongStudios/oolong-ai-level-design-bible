@@ -1,0 +1,14 @@
+Slateport City Battle Tent Lobby
+size: 13x10 steps | type: indoor
+warps: (6,9) -> SlateportCity; (7,9) -> SlateportCity
+
+#############
+######.######
+#.##.....####
+#.#.......###
+#.####.######
+.N##S#N####..
+.............
+...N.........
+#N.........N#
+##....DD...##

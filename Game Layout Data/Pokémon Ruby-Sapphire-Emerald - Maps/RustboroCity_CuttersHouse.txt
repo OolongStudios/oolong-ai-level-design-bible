@@ -1,0 +1,13 @@
+Rustboro City Cutters House
+size: 11x9 steps | type: indoor
+warps: (5,8) -> RustboroCity; (6,8) -> RustboroCity
+
+###########
+###########
+.........N.
+...........
+........##.
+.......N##.
+...........
+...........
+##...DD....

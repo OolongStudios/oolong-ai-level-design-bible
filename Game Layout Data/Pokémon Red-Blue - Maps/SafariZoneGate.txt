@@ -1,0 +1,10 @@
+Safari Zone Gate
+size: 8x6 steps | tileset: gate
+warps: (3,5) -> previous outdoor map; (4,5) -> previous outdoor map; (3,0) -> SafariZoneCenter; (4,0) -> SafariZoneCenter
+
+##.DD.##
+###..###
+#.#..#N#
+#.#..#.#
+#N#..#.#
+##.DD.##

@@ -1,0 +1,17 @@
+Littleroot Town Professor Birchs Lab
+size: 13x13 steps | type: indoor
+warps: (6,12) -> LittlerootTown; (7,12) -> LittlerootTown
+
+#############
+#S#SS##SS####
+#.#........##
+#...........#
+......NN.##..
+.............
+####......##.
+SSSS......SS#
+......i..N...
+.S.........S#
+#S.........S.
+##.........##
+...#..DD.....

@@ -1,0 +1,14 @@
+Verdanturf Town Battle Tent Lobby
+size: 13x10 steps | type: indoor
+warps: (6,9) -> VerdanturfTown; (7,9) -> VerdanturfTown
+
+#############
+######.######
+#.##.....####
+#.#.......###
+#.####.######
+N.##S#N####..
+............N
+.........N...
+#NN.........#
+##....DD...##

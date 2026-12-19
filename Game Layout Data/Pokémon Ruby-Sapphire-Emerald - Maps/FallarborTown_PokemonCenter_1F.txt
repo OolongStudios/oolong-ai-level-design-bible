@@ -1,0 +1,13 @@
+Fallarbor Town Pokemon Center 1F
+size: 14x9 steps | type: indoor
+warps: (7,8) -> FallarborTown; (6,8) -> FallarborTown; (1,6) -> FallarborTown_PokemonCenter_2F
+
+##############
+##############
+....###N##N...
+..N.######....
+..............
+..............
+#D........N##.
+...........##.
+#.....DD.....#

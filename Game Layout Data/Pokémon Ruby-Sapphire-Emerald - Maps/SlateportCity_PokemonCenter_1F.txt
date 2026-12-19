@@ -1,0 +1,13 @@
+Slateport City Pokemon Center 1F
+size: 14x9 steps | type: indoor
+warps: (7,8) -> SlateportCity; (6,8) -> SlateportCity; (1,6) -> SlateportCity_PokemonCenter_2F
+
+##############
+##############
+....###N##....
+..N.######....
+..............
+..............
+#D.........##.
+..........N##.
+#.....DD.....#

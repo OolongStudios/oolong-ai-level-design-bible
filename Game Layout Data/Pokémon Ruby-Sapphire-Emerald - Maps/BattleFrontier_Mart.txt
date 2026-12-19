@@ -1,0 +1,12 @@
+Battle Frontier Mart
+size: 11x8 steps | type: indoor
+warps: (3,7) -> BattleFrontier_OutsideWest; (4,7) -> BattleFrontier_OutsideWest
+
+###########
+###########
+..#........
+.N#.......#
+###..N##N.#
+.....N##..#
+......##..#
+...DD......

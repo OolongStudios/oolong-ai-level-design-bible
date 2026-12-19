@@ -1,0 +1,12 @@
+Rocket Hideout Elevator
+size: 6x8 steps | tileset: lobby
+warps: (2,1) -> RocketHideoutB1F; (3,1) -> RocketHideoutB1F
+
+######
+#SDD##
+#....#
+#....#
+#....#
+#....#
+#....#
+######

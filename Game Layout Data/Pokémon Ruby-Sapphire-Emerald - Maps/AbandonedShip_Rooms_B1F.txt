@@ -1,0 +1,12 @@
+Abandoned Ship Rooms B1F
+size: 27x8 steps | type: underground
+warps: (4,1) -> AbandonedShip_Corridors_B1F; (13,1) -> AbandonedShip_Corridors_B1F; (22,1) -> AbandonedShip_Corridors_B1F
+
+####.#################.####
+####D########D########D####
+###...######.....####...###
+###...######.....####...###
+#.......##......###.......#
+#.##...###.~~~~~.##.......#
+#.##....##.~~~~~.##.....#N#
+##....i.##.~~~~~.##......##

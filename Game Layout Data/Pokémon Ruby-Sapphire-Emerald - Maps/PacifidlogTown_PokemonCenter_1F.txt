@@ -1,0 +1,13 @@
+Pacifidlog Town Pokemon Center 1F
+size: 14x9 steps | type: indoor
+warps: (7,8) -> PacifidlogTown; (6,8) -> PacifidlogTown; (1,6) -> PacifidlogTown_PokemonCenter_2F
+
+##############
+##############
+..N.###N##....
+....######....
+..............
+....N.........
+#D........N##.
+...........##.
+#.....DD....N#

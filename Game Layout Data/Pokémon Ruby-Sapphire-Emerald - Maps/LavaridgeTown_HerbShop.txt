@@ -1,0 +1,12 @@
+Lavaridge Town Herb Shop
+size: 11x8 steps | type: indoor
+warps: (3,7) -> LavaridgeTown; (4,7) -> LavaridgeTown
+
+###########
+###########
+...N.#.....
+######...N#
+..........#
+.......N..#
+...........
+##.DD....##

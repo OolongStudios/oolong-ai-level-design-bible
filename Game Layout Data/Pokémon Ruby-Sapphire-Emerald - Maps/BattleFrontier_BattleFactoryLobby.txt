@@ -1,0 +1,16 @@
+Battle Frontier Battle Factory Lobby
+size: 19x12 steps | type: indoor
+warps: (9,11) -> BattleFrontier_OutsideWest; (10,11) -> BattleFrontier_OutsideWest
+
+###################
+###################
+#######.....#######
+#######.....#######
+####.####S####.####
+###....#...#....###
+..##..##...##...#..
+..S#N####.#S##N##..
+...................
+...................
+......N............
+...N.....DD..NN#.#.

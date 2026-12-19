@@ -1,0 +1,12 @@
+Cerulean Mart
+size: 8x8 steps | tileset: mart
+warps: (3,7) -> previous outdoor map; (4,7) -> previous outdoor map
+
+########
+########
+......N.
+##..####
+##.N####
+N#......
+##......
+...DD...

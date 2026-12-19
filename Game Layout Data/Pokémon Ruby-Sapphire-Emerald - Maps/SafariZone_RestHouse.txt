@@ -1,0 +1,13 @@
+Safari Zone Rest House
+size: 10x9 steps | type: indoor
+warps: (3,8) -> SafariZone_Southwest; (4,8) -> SafariZone_Southwest
+
+##########
+##########
+##########
+##########
+.......NN.
+..N##.....
+...##.....
+..........
+...DD.....

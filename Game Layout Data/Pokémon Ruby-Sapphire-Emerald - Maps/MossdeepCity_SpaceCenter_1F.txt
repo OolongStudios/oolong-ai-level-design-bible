@@ -1,0 +1,14 @@
+Mossdeep City Space Center 1F
+size: 16x10 steps | type: indoor
+warps: (7,9) -> MossdeepCity; (8,9) -> MossdeepCity; (13,1) -> MossdeepCity_SpaceCenter_2F
+
+#..############.
+#############D##
+..N....N..T..T..
+................
+.N..............
+..N###....##.##.
+..####N....T....
+..........####N.
+..........####..
+.......DD...T...

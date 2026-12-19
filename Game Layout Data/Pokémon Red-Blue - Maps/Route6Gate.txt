@@ -1,0 +1,10 @@
+Route 6 Gate
+size: 8x6 steps | tileset: gate
+warps: (3,5) -> previous outdoor map; (4,5) -> previous outdoor map; (3,0) -> previous outdoor map; (4,0) -> previous outdoor map
+
+##.DD.##
+###..###
+#.#..#N#
+#.#..#.#
+#.#..#.#
+##.DD.##

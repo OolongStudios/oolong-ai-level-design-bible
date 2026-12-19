@@ -1,0 +1,12 @@
+Abandoned Ship Underwater 1
+size: 8x8 steps | type: underwater
+warps: (3,7) -> AbandonedShip_Underwater2; (4,7) -> AbandonedShip_Underwater2
+
+########
+########
+~~~~~~~~
+~~~~~~~~
+~~~~~~~~
+~~~~~~~~
+~~~~~~~~
+~~~DD~~~

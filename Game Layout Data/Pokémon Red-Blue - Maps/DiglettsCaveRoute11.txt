@@ -1,0 +1,12 @@
+Digletts Cave Route 11
+size: 8x8 steps | tileset: cavern
+warps: (2,7) -> previous outdoor map; (3,7) -> previous outdoor map; (4,4) -> DiglettsCave
+
+########
+########
+#.....##
+#.N...##
+#...D.##
+#.....##
+#.....##
+##DD####

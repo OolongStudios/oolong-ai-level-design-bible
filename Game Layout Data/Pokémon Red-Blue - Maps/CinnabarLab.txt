@@ -1,0 +1,12 @@
+Cinnabar Lab
+size: 18x8 steps | tileset: lab
+warps: (2,7) -> previous outdoor map; (3,7) -> previous outdoor map; (8,4) -> CinnabarLabTradeRoom; (12,4) -> CinnabarLabMetronomeRoom; (16,4) -> CinnabarLabFossilRoom
+
+##################
+##################
+###S##############
+#N...#############
+......##DS##DS##DS
+..................
+..................
+..DD..............

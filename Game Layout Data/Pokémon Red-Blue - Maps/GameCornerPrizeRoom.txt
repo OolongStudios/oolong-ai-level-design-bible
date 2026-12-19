@@ -1,0 +1,12 @@
+Game Corner Prize Room
+size: 10x8 steps | tileset: lobby
+warps: (4,7) -> previous outdoor map; (5,7) -> previous outdoor map
+
+##########
+##########
+##S#S#S###
+.......N..
+.N........
+..........
+####..####
+####DD####

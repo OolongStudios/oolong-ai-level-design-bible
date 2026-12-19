@@ -1,0 +1,13 @@
+Dewford Town Pokemon Center 1F
+size: 14x9 steps | type: indoor
+warps: (7,8) -> DewfordTown; (6,8) -> DewfordTown; (1,6) -> DewfordTown_PokemonCenter_2F
+
+##############
+##############
+....###N##....
+....######....
+..............
+.....N........
+#D........N##.
+...........##.
+#.....DD.....#

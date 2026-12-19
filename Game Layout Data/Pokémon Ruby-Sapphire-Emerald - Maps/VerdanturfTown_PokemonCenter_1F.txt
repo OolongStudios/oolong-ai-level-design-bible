@@ -1,0 +1,13 @@
+Verdanturf Town Pokemon Center 1F
+size: 14x9 steps | type: indoor
+warps: (7,8) -> VerdanturfTown; (6,8) -> VerdanturfTown; (1,6) -> VerdanturfTown_PokemonCenter_2F
+
+##############
+##############
+....###N##..N.
+....######....
+..............
+....N.........
+#D........N##.
+...........##.
+#.....DD.....#

@@ -1,0 +1,12 @@
+Petalburg City Mart
+size: 11x8 steps | type: indoor
+warps: (3,7) -> PetalburgCity; (4,7) -> PetalburgCity
+
+###########
+###########
+..#........
+.N#...N...#
+###...##.N#
+.....N##..#
+......##..#
+...DD......

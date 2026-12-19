@@ -1,0 +1,11 @@
+Sootopolis City Lotad And Seedot House
+size: 8x7 steps | type: indoor
+warps: (3,6) -> SootopolisCity; (4,6) -> SootopolisCity
+
+########
+##S##S##
+......##
+...##...
+..N##N..
+........
+...DD...

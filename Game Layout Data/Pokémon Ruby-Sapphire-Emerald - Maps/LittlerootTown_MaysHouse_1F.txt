@@ -1,0 +1,13 @@
+Littleroot Town Mays House 1F
+size: 11x9 steps | type: indoor
+warps: (1,8) -> LittlerootTown; (2,8) -> LittlerootTown; (2,2) -> LittlerootTown_MaysHouse_2F
+
+###########
+###########
+##D#..#####
+.........N.
+......###..
+......N..N.
+.....N##N..
+......##N..
+.DD........

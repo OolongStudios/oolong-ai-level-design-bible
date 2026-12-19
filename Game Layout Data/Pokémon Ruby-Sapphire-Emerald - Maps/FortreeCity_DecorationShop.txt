@@ -1,0 +1,10 @@
+Fortree City Decoration Shop
+size: 8x6 steps | type: indoor
+warps: (3,5) -> FortreeCity; (4,5) -> FortreeCity
+
+########
+########
+#N.##.N#
+########
+N.......
+#..DD.N#

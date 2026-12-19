@@ -1,0 +1,8 @@
+Celadon Mart Elevator
+size: 4x4 steps | tileset: lobby
+warps: (1,3) -> CeladonMart1F; (2,3) -> CeladonMart1F
+
+###S
+....
+....
+.DD.

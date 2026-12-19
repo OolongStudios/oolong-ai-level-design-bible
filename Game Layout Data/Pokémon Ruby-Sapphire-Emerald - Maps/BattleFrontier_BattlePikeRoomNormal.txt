@@ -1,0 +1,11 @@
+Battle Frontier Battle Pike Room Normal
+size: 9x8 steps | type: indoor
+
+#########
+#########
+#########
+####.####
+..#NN.#..
+.........
+.........
+..#...#..

@@ -1,0 +1,8 @@
+Battle Frontier Battle Tower Corridor
+size: 17x5 steps | type: indoor
+
+#################
+#################
+.........N.......
+.................
+#...............#

@@ -1,0 +1,12 @@
+Oldale Town Mart
+size: 11x8 steps | type: indoor
+warps: (3,7) -> OldaleTown; (4,7) -> OldaleTown
+
+###########
+###########
+..#........
+.N#.......#
+###...##.N#
+.....N##..#
+......##..#
+...DD......

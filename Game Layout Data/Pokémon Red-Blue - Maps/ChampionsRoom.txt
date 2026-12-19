@@ -1,0 +1,12 @@
+Champions Room
+size: 8x8 steps | tileset: gym
+warps: (3,7) -> LancesRoom; (4,7) -> LancesRoom; (3,0) -> HallOfFame; (4,0) -> HallOfFame
+
+###DD###
+#.#..#.#
+#...N..#
+#......#
+#......#
+#......#
+#.#..#.#
+###DD###

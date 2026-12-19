@@ -1,0 +1,13 @@
+New Mauville Entrance
+size: 9x9 steps | type: underground
+warps: (4,6) -> Route110; (4,1) -> NewMauville_Inside
+
+#########
+####D####
+##.....##
+##.....##
+##.....##
+##.....##
+##..D..##
+#########
+#########

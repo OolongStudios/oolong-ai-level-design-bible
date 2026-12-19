@@ -1,0 +1,13 @@
+Lilycove City Cove Lily Motel 1F
+size: 12x9 steps | type: indoor
+warps: (5,8) -> LilycoveCity; (6,8) -> LilycoveCity; (2,1) -> LilycoveCity_CoveLilyMotel_2F
+
+############
+##D#########
+............
+..........N.
+..##....##..
+..##....##..
+............
+............
+.....DD.....

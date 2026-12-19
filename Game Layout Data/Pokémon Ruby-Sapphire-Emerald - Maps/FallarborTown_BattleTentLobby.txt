@@ -1,0 +1,14 @@
+Fallarbor Town Battle Tent Lobby
+size: 13x10 steps | type: indoor
+warps: (6,9) -> FallarborTown; (7,9) -> FallarborTown
+
+#############
+######.######
+#.##.....####
+#.#.......###
+#.####.######
+.N##S#N####..
+............N
+N............
+#...........#
+##....DD..N##

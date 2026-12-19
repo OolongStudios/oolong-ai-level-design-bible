@@ -1,0 +1,12 @@
+Pewter Pokecenter
+size: 14x8 steps | tileset: pokecenter
+warps: (3,7) -> previous outdoor map; (4,7) -> previous outdoor map
+
+##########.#.#
+###N.###......
+###########N##
+.N...........#
+#.............
+#.............
+##....##....##
+##.DD.##...N##

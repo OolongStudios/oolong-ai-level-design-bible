@@ -1,0 +1,12 @@
+Viridian Forest North Gate
+size: 10x8 steps | tileset: forest_gate
+warps: (4,0) -> previous outdoor map; (5,0) -> previous outdoor map; (4,7) -> ViridianForest; (5,7) -> ViridianForest
+
+####DD####
+..........
+#..N..#.##
+#.....#.##
+#........#
+#.N...#.##
+#.....#.##
+#...DD...#

@@ -1,0 +1,13 @@
+Petalburg City House 1
+size: 10x9 steps | type: indoor
+warps: (3,8) -> PetalburgCity; (4,8) -> PetalburgCity
+
+##########
+########..
+........##
+..........
+..##N..N..
+..##......
+..........
+..........
+...DD....#

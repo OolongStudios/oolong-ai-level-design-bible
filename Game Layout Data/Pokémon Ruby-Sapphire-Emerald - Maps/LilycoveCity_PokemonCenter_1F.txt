@@ -1,0 +1,13 @@
+Lilycove City Pokemon Center 1F
+size: 14x9 steps | type: indoor
+warps: (7,8) -> LilycoveCity; (6,8) -> LilycoveCity; (1,6) -> LilycoveCity_PokemonCenter_2F
+
+##############
+##############
+....###N##....
+.NN.######....
+..............
+..............
+#D.........##.
+..........N##.
+#.....DD...N.#

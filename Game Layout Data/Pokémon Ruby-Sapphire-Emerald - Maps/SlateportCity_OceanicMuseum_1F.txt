@@ -1,0 +1,13 @@
+Slateport City Oceanic Museum 1F
+size: 20x9 steps | type: indoor
+warps: (9,8) -> SlateportCity; (10,8) -> SlateportCity; (6,1) -> SlateportCity_OceanicMuseum_2F
+
+####################
+##SS##D##SS#SS##SS##
+....N.....N.N.......
+........N...........
+..SN...N.N....NS..S.
+..................N.
+.....####..####.....
+..S..#.N#..#N.#..NS.
+..N..#..#DD#..#...N.

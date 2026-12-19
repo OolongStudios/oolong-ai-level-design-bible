@@ -1,0 +1,12 @@
+Museum 1F
+size: 20x8 steps | tileset: museum
+warps: (10,7) -> previous outdoor map; (11,7) -> previous outdoor map; (16,7) -> previous outdoor map; (17,7) -> previous outdoor map; (7,7) -> Museum2F
+
+####################
+...........#########
+.####......#...NN...
+.####......#........
+.N.........#N....N..
+.####...#..####.....
+.####...#....##....#
+.......D#.DD.##.DD.#

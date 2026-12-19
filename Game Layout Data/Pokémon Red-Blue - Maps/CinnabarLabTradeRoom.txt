@@ -1,0 +1,12 @@
+Cinnabar Lab Trade Room
+size: 8x8 steps | tileset: lab
+warps: (2,7) -> CinnabarLab; (3,7) -> CinnabarLab
+
+########
+#......#
+...N....
+...###..
+.N.###..
+.....N..
+#......#
+#.DD...#

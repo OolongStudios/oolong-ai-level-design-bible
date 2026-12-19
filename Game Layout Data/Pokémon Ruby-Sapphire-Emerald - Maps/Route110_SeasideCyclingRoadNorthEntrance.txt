@@ -1,0 +1,10 @@
+Route 110 Seaside Cycling Road North Entrance
+size: 15x6 steps | type: indoor
+warps: (1,5) -> Route110; (2,5) -> Route110; (12,5) -> Route110; (13,5) -> Route110
+
+###############
+###############
+.....#.N..#....
+.....######....
+...............
+#DD...####..DD#

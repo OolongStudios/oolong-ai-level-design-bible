@@ -1,0 +1,11 @@
+Abandoned Ship Captains Office
+size: 9x7 steps | type: underground
+warps: (7,6) -> AbandonedShip_Deck; (8,6) -> AbandonedShip_Deck
+
+#########
+#########
+.......##
+#........
+#..N.....
+...##....
+i..##..DD

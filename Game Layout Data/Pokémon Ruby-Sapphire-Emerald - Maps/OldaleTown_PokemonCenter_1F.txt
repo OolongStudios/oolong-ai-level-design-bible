@@ -1,0 +1,13 @@
+Oldale Town Pokemon Center 1F
+size: 14x9 steps | type: indoor
+warps: (7,8) -> OldaleTown; (6,8) -> OldaleTown; (1,6) -> OldaleTown_PokemonCenter_2F
+
+##############
+##############
+....###N##....
+....######....
+....N.........
+..............
+#D........N##.
+...N.......##.
+#.....DD.....#

@@ -1,0 +1,18 @@
+Route 16 Gate 1F
+size: 8x14 steps | tileset: gate
+warps: (0,8) -> previous outdoor map; (0,9) -> previous outdoor map; (7,8) -> previous outdoor map; (7,9) -> previous outdoor map; (0,2) -> previous outdoor map; (0,3) -> previous outdoor map; (7,2) -> previous outdoor map; (7,3) -> previous outdoor map; (6,12) -> Route16Gate2F
+
+########
+########
+D......D
+D...N..D
+########
+#...N..#
+########
+........
+D......D
+D......D
+........
+#####.##
+#...#.D#
+########

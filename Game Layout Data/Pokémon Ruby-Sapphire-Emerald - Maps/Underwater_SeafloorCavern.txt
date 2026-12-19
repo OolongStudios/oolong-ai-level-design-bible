@@ -1,0 +1,13 @@
+Underwater Seafloor Cavern
+size: 14x9 steps | type: underwater
+warps: (6,7) -> Underwater_Route128
+
+##############
+##############
+##############
+##############
+#####NNNN#####
+####~~~~~~####
+###~~~~~~~####
+####~~D~~~####
+##############

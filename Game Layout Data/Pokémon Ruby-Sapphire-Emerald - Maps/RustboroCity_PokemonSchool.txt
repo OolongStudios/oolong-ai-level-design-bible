@@ -1,0 +1,15 @@
+Rustboro City Pokemon School
+size: 12x11 steps | type: indoor
+warps: (5,10) -> RustboroCity; (6,10) -> RustboroCity
+
+############
+############
+....SSSS....
+.....N......
+.....##.....
+.#.S....#.#.
+...N....NN..
+.#.#....#.#.
+...N......N.
+.#.#....#.#.
+N....DD.....

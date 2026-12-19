@@ -1,0 +1,12 @@
+Wardens House
+size: 10x8 steps | tileset: lab
+warps: (4,7) -> previous outdoor map; (5,7) -> previous outdoor map
+
+##########
+..........
+##..##.###
+..N.SS.#i#
+........B.
+..........
+#........#
+#...DD...#

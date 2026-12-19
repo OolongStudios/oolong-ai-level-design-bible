@@ -1,0 +1,13 @@
+Ever Grande City Pokemon Center 1F
+size: 14x9 steps | type: indoor
+warps: (7,8) -> EverGrandeCity; (6,8) -> EverGrandeCity; (1,6) -> EverGrandeCity_PokemonCenter_2F
+
+##############
+##############
+....###N##....
+....######....
+.........N....
+.....N........
+#D.........##.
+..........N##.
+#.....DD.....#

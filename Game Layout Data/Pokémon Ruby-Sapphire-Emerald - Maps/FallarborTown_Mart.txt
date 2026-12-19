@@ -1,0 +1,12 @@
+Fallarbor Town Mart
+size: 11x8 steps | type: indoor
+warps: (3,7) -> FallarborTown; (4,7) -> FallarborTown
+
+###########
+###########
+..#....N...
+.N#..N....#
+###...##..#
+..N...##..#
+......##.N#
+...DD......

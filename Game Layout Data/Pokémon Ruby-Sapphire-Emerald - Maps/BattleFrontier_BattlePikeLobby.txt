@@ -1,0 +1,17 @@
+Battle Frontier Battle Pike Lobby
+size: 11x13 steps | type: indoor
+warps: (5,12) -> BattleFrontier_OutsideWest; (4,12) -> BattleFrontier_OutsideWest; (6,12) -> BattleFrontier_OutsideWest
+
+###########
+###########
+###########
+#S#.#.#.S##
+...#...#...
+N...#N#....
+...........
+.#.......#.
+#..#...#..#
+........N.N
+.#.......#.
+...........
+...#DDD#...

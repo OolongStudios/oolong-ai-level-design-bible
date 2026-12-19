@@ -1,0 +1,12 @@
+Navel Rock Up 3
+size: 9x8 steps | type: underground
+warps: (5,5) -> NavelRock_Up2; (3,3) -> NavelRock_Up4
+
+.........
+.#######.
+.#######.
+.##D..##.
+.##...##.
+.##..D##.
+.#######.
+.#######.

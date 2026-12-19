@@ -1,0 +1,12 @@
+Celadon Chief House
+size: 8x8 steps | tileset: mansion
+warps: (2,7) -> previous outdoor map; (3,7) -> previous outdoor map
+
+########
+..####..
+....N...
+..####..
+.N####..
+........
+##...N##
+##DD..##

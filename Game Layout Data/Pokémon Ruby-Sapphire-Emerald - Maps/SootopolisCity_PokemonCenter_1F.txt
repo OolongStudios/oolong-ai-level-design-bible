@@ -1,0 +1,13 @@
+Sootopolis City Pokemon Center 1F
+size: 14x9 steps | type: indoor
+warps: (7,8) -> SootopolisCity; (6,8) -> SootopolisCity; (1,6) -> SootopolisCity_PokemonCenter_2F
+
+##############
+##############
+....###N##....
+..N.######....
+............N.
+..............
+#D.........##.
+....N......##.
+#.....DD.....#

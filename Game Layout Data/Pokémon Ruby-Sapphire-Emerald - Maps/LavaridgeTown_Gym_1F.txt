@@ -1,0 +1,23 @@
+Lavaridge Town Gym 1F
+size: 17x19 steps | type: indoor
+warps: (13,18) -> LavaridgeTown; (14,18) -> LavaridgeTown; (10,18) -> LavaridgeTown_Gym_B1F; (8,9) -> LavaridgeTown_Gym_B1F; (4,18) -> LavaridgeTown_Gym_B1F; (5,14) -> LavaridgeTown_Gym_B1F; (0,17) -> LavaridgeTown_Gym_B1F; (5,9) -> LavaridgeTown_Gym_B1F; (2,15) -> LavaridgeTown_Gym_B1F; (3,14) -> LavaridgeTown_Gym_B1F; (1,14) -> LavaridgeTown_Gym_B1F; (0,10) -> LavaridgeTown_Gym_B1F; (3,10) -> LavaridgeTown_Gym_B1F; (0,6) -> LavaridgeTown_Gym_B1F; (3,6) -> LavaridgeTown_Gym_B1F; (5,6) -> LavaridgeTown_Gym_B1F; (2,3) -> LavaridgeTown_Gym_B1F; (5,2) -> LavaridgeTown_Gym_B1F; (7,2) -> LavaridgeTown_Gym_B1F; (8,6) -> LavaridgeTown_Gym_B1F; (10,6) -> LavaridgeTown_Gym_B1F; (4,16) -> LavaridgeTown_Gym_B1F; (12,3) -> LavaridgeTown_Gym_B1F; (14,6) -> LavaridgeTown_Gym_B1F; (13,17) -> LavaridgeTown_Gym_B1F; (12,12) -> LavaridgeTown_Gym_B1F
+
+#################
+#################
+.....D#D...#....#
+..D...#....#D...#
+......#....#....#
+......#....#....#
+D..D.D#.D.D#..D.#
+#################
+#################
+....#D.#D.##.N.##
+D..D#..#..##...##
+....#..#..#.....#
+....#..#..#.D...#
+....#..#..#vvvvv#
+.D.D#D.#..#.....#
+..D.#vv#..S.....S
+....D..#....N....
+D......#.....D...
+....D..#..D..DD..

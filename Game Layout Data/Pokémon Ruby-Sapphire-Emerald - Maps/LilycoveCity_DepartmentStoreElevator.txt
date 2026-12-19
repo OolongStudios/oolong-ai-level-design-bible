@@ -1,0 +1,10 @@
+Lilycove City Department Store Elevator
+size: 5x6 steps | type: indoor
+warps: (1,5) -> MAP_DYNAMIC; (2,5) -> MAP_DYNAMIC
+
+#####
+#####
+#####
+.....
+.....
+NDD..

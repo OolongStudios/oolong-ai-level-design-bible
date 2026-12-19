@@ -1,0 +1,15 @@
+Slateport City Pokemon Fan Club
+size: 14x11 steps | type: indoor
+warps: (6,10) -> SlateportCity; (7,10) -> SlateportCity
+
+##############
+##############
+####..N...####
+........N.....
+...........N..
+.N....N....N..
+.....####.....
+.....####.....
+..........NN..
+...N..........
+#.....DD.....#

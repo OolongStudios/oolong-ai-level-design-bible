@@ -1,0 +1,12 @@
+Fuchsia Meeting Room
+size: 14x8 steps | tileset: lab
+warps: (4,7) -> previous outdoor map; (5,7) -> previous outdoor map
+
+##############
+####N.....N...
+N....###..##..
+.....###..##..
+..............
+##..##########
+#............#
+#...DD.......#

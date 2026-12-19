@@ -1,0 +1,13 @@
+Route 116 Tunnelers Rest House
+size: 10x9 steps | type: indoor
+warps: (4,8) -> Route116; (5,8) -> Route116
+
+##########
+##########
+.......N..
+..........
+.##....##.
+.##...N##.
+...N......
+..........
+....DD....

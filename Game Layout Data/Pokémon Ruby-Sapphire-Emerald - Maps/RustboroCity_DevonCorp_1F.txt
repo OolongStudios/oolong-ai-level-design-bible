@@ -1,0 +1,13 @@
+Rustboro City Devon Corp 1F
+size: 19x9 steps | type: indoor
+warps: (5,8) -> RustboroCity; (6,8) -> RustboroCity; (14,1) -> RustboroCity_DevonCorp_2F
+
+##############.####
+##############D####
+###S....S####...###
+###..N...####...###
+########.####...###
+...............N...
+..N................
+...................
+.....DD............

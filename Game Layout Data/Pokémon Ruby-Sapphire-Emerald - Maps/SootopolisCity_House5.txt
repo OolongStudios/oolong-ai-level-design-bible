@@ -1,0 +1,11 @@
+Sootopolis City House 5
+size: 8x7 steps | type: indoor
+warps: (3,6) -> SootopolisCity; (4,6) -> SootopolisCity
+
+########
+########
+#......#
+...N##N.
+....##..
+........
+...DD...

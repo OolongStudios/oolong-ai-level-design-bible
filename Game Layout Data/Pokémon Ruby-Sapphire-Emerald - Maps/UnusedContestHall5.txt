@@ -1,0 +1,4 @@
+Unused Contest Hall 5
+size: 1x1 steps | type: indoor
+
+#

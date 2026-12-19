@@ -1,0 +1,12 @@
+Viridian Forest South Gate
+size: 10x8 steps | tileset: forest_gate
+warps: (4,0) -> ViridianForest; (5,0) -> ViridianForest; (4,7) -> previous outdoor map; (5,7) -> previous outdoor map
+
+####DD####
+..........
+#.....#.##
+#.....#.##
+#.N.....N#
+#.....#.##
+#.....#.##
+#...DD...#

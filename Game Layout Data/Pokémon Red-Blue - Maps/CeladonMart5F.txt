@@ -1,0 +1,12 @@
+Celadon Mart 5F
+size: 20x8 steps | tileset: lobby
+warps: (12,1) -> CeladonMartRoof; (16,1) -> CeladonMart4F; (1,1) -> CeladonMartElevator
+
+####################
+#D##########D#S#D###
+....#..#............
+....#NN#..####..####
+....####..####..####
+..............N.....
+..N.......####..####
+..........####..####

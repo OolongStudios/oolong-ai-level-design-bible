@@ -1,0 +1,11 @@
+Battle Frontier Battle Pike Room Final
+size: 5x8 steps | type: indoor
+
+#####
+#####
+#####
+.###.
+#.N.#
+.....
+.....
+#...#

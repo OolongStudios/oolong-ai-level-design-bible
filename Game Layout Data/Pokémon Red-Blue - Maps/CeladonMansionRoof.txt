@@ -1,0 +1,16 @@
+Celadon Mansion Roof
+size: 8x12 steps | tileset: mansion
+warps: (6,1) -> CeladonMansion3F; (2,1) -> CeladonMansion3F; (2,7) -> CeladonMansionRoofHouse
+
+########
+#.D..#D#
+#....#.#
+#....#.#
+####.#.#
+####.#.#
+####.#.#
+##DS.#.#
+#....#.#
+######.#
+#......#
+########

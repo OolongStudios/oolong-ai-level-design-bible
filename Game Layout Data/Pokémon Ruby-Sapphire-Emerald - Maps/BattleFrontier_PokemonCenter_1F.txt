@@ -1,0 +1,13 @@
+Battle Frontier Pokemon Center 1F
+size: 14x9 steps | type: indoor
+warps: (7,8) -> BattleFrontier_OutsideEast; (6,8) -> BattleFrontier_OutsideEast; (1,6) -> BattleFrontier_PokemonCenter_2F
+
+##############
+##############
+....###N##....
+.NN.######....
+...........N..
+....N.........
+#D.........##.
+...........##.
+#.....DD.....#

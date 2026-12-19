@@ -1,0 +1,16 @@
+Ever Grande City Pokemon League 1F
+size: 19x12 steps | type: indoor
+warps: (9,11) -> EverGrandeCity; (10,11) -> EverGrandeCity; (9,1) -> EverGrandeCity_Hall5; (10,1) -> EverGrandeCity_Hall5; (1,7) -> EverGrandeCity_PokemonLeague_2F
+
+###################
+#########DD########
+.##N##..N..N..#.N..
+######........#####
+...................
+...................
+...................
+#D...............##
+...............##..
+...............##..
+...##..............
+#####....DD.......#

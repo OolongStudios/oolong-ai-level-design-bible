@@ -1,0 +1,16 @@
+Seafloor Cavern Room 2
+size: 18x12 steps | type: underground
+warps: (10,7) -> SeafloorCavern_Room1; (4,10) -> SeafloorCavern_Room4; (6,1) -> SeafloorCavern_Room6; (11,1) -> SeafloorCavern_Room7
+
+##################
+######D####D######
+####...####..#####
+####.....RB..B####
+####.##B##.##.####
+####B##.##.##B####
+###.....##....####
+###.....R.D.######
+####B#############
+###..#############
+###.D..###########
+##################

@@ -1,0 +1,23 @@
+Lavender Town
+size: 20x18 steps | tileset: overworld
+connections: north Route10 (offset 0), south Route12 (offset 0), west Route8 (offset 0)
+warps: (3,5) -> LavenderPokecenter; (14,5) -> PokemonTower1F; (7,9) -> MrFujisHouse; (15,13) -> LavenderMart; (3,13) -> LavenderCuboneHouse; (7,13) -> NameRatersHouse
+
+######....<#########
+vvvvvv....<#########
+..####....<#########
+..####...S<#########
+..####....<#########
+..#DS#....vvvvDvvv##
+..................<#
+........N........S<#
+......####........<#
+.....S#D##.S...N..<#
+.........N....####<#
+..............####<#
+..########....####<#
+..#D###D##....#DS#<#
+..................<#
+..................<#
+########..##########
+########..<#########

@@ -1,0 +1,12 @@
+Pokemon Fan Club
+size: 8x8 steps | tileset: interior
+warps: (2,7) -> previous outdoor map; (3,7) -> previous outdoor map
+
+#S####S#
+...N.N..
+..####..
+.N####N.
+.N####N.
+........
+........
+..DD....

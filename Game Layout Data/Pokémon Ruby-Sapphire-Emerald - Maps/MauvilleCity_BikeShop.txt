@@ -1,0 +1,13 @@
+Mauville City Bike Shop
+size: 12x9 steps | type: indoor
+warps: (3,8) -> MauvilleCity; (4,8) -> MauvilleCity
+
+############
+########S##S
+###...#.....
+#######.....
+##....##..##
+##N.......##
+##.....N..##
+##........##
+##.DD.....##

@@ -1,0 +1,13 @@
+Lavaridge Town Pokemon Center 1F
+size: 14x9 steps | type: indoor
+warps: (7,8) -> LavaridgeTown; (6,8) -> LavaridgeTown; (1,6) -> LavaridgeTown_PokemonCenter_2F; (2,1) -> LavaridgeTown
+
+##############
+##D###########
+....###N##....
+.N..######....
+..............
+..............
+#D........N##.
+...........##.
+#.....DD...N.#

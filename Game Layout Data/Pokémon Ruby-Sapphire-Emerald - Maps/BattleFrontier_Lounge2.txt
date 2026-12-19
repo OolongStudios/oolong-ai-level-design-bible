@@ -1,0 +1,12 @@
+Battle Frontier Lounge 2
+size: 13x8 steps | type: indoor
+warps: (1,7) -> BattleFrontier_OutsideWest; (2,7) -> BattleFrontier_OutsideWest
+
+#############
+#############
+.#####.#####.
+..........N..
+......#.N.N..
+..........N..
+....N.#......
+#DD.........#

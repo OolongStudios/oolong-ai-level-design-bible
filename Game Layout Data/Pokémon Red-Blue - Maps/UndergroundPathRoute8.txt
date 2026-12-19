@@ -1,0 +1,12 @@
+Underground Path Route 8
+size: 8x8 steps | tileset: gate
+warps: (3,7) -> previous outdoor map; (4,7) -> previous outdoor map; (4,4) -> UndergroundPathWestEast
+
+########
+#......#
+.##..##.
+.#....#.
+.#.ND.#.
+.#....#.
+###..###
+#..DD..#

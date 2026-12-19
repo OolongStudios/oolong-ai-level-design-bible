@@ -1,0 +1,14 @@
+Route 11 Gate 1F
+size: 8x10 steps | tileset: gate
+warps: (0,4) -> previous outdoor map; (0,5) -> previous outdoor map; (7,4) -> previous outdoor map; (7,5) -> previous outdoor map; (6,8) -> Route11Gate2F
+
+########
+#...N..#
+########
+........
+D......D
+D......D
+........
+#####.##
+#...#.D#
+########

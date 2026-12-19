@@ -1,0 +1,13 @@
+Rustboro City Flat 2 1F
+size: 14x9 steps | type: indoor
+warps: (2,8) -> RustboroCity; (3,8) -> RustboroCity; (3,1) -> RustboroCity_Flat2_2F
+
+##############
+###D##########
+.....#........
+.....#...##...
+.....#..N##N..
+.....#........
+.....#..######
+.....#..######
+..DD..........

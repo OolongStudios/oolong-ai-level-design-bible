@@ -1,0 +1,18 @@
+Battle Frontier Battle Palace Corridor
+size: 17x14 steps | type: indoor
+warps: (8,13) -> BattleFrontier_BattlePalaceLobby; (9,13) -> BattleFrontier_BattlePalaceLobby; (6,3) -> BattleFrontier_BattlePalaceBattleRoom; (10,3) -> BattleFrontier_BattlePalaceBattleRoom
+
+################.
+####.#######.####
+####.#.###.#.####
+######D###D######
+.................
+.".N.........".N.
+~~~.".......N.~~~
+~~~"........".~~~
+~~~"........."~~~
+~~~.N......."N~~~
+~~~N........."~~~
+~~~"........".~~~
+~~~."...N...".~~~
+........DD.......

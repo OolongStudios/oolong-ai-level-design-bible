@@ -1,0 +1,12 @@
+Verdanturf Town Mart
+size: 11x8 steps | type: indoor
+warps: (3,7) -> VerdanturfTown; (4,7) -> VerdanturfTown
+
+###########
+###########
+..#N.......
+.N#.......#
+###..N##..#
+......##N.#
+......##..#
+...DD......

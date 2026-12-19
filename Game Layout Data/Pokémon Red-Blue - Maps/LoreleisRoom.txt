@@ -1,0 +1,16 @@
+Loreleis Room
+size: 10x12 steps | tileset: gym
+warps: (4,11) -> IndigoPlateauLobby; (5,11) -> IndigoPlateauLobby; (4,0) -> BrunosRoom; (5,0) -> BrunosRoom
+
+####DD####
+~~~~..~~~~
+~~...T..~~
+~~......~~
+~~......~~
+~~......~~
+~~~~..~~~~
+~~~~..~~~~
+~~~#..~~~~
+~~~#..~~~~
+~~##..##~~
+~~##DD##~~

@@ -1,0 +1,18 @@
+Seafloor Cavern Room 8
+size: 11x14 steps | type: underground
+warps: (5,2) -> SeafloorCavern_Room9; (5,12) -> SeafloorCavern_Room3
+
+###########
+###########
+##.##D##.##
+####...####
+###BB.BB###
+###.BBB.###
+###B...B###
+###.BBB.###
+###.....###
+###.....###
+###.vvv.###
+###.....###
+###..D..###
+###########

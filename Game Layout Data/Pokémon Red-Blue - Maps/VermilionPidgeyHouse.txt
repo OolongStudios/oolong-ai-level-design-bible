@@ -1,0 +1,12 @@
+Vermilion Pidgey House
+size: 8x8 steps | tileset: house
+warps: (2,7) -> previous outdoor map; (3,7) -> previous outdoor map
+
+########
+##.....#
+........
+...#NN..
+...##...
+...N....
+#......#
+#.DD...#

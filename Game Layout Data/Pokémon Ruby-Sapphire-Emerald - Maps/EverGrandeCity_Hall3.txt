@@ -1,0 +1,17 @@
+Ever Grande City Hall 3
+size: 11x13 steps | type: indoor
+warps: (5,12) -> EverGrandeCity_GlaciasRoom; (5,2) -> EverGrandeCity_DrakesRoom; (4,12) -> EverGrandeCity_GlaciasRoom; (6,12) -> EverGrandeCity_GlaciasRoom
+
+###########
+###########
+#####D#####
+...........
+...........
+####...####
+####...####
+####...####
+####...####
+####...####
+####...####
+####...####
+####DDD####

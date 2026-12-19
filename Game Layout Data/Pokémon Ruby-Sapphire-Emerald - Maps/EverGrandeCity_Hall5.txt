@@ -1,0 +1,17 @@
+Ever Grande City Hall 5
+size: 11x13 steps | type: indoor
+warps: (5,12) -> EverGrandeCity_PokemonLeague_1F; (5,2) -> EverGrandeCity_SidneysRoom; (4,12) -> EverGrandeCity_PokemonLeague_1F; (6,12) -> EverGrandeCity_PokemonLeague_1F
+
+###########
+###########
+#####D#####
+...........
+...........
+####...####
+####...####
+####...####
+####...####
+####...####
+####...####
+####...####
+####DDD####

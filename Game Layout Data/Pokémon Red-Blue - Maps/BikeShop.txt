@@ -1,0 +1,12 @@
+Bike Shop
+size: 8x8 steps | tileset: club
+warps: (2,7) -> previous outdoor map; (3,7) -> previous outdoor map
+
+########
+####.#..
+####.#N.
+.N...###
+##......
+##......
+.....N#.
+..DD...#

@@ -1,0 +1,17 @@
+Ever Grande City Champions Room
+size: 13x13 steps | type: indoor
+warps: (6,12) -> EverGrandeCity_Hall4; (6,2) -> EverGrandeCity_HallOfFame
+
+#############
+#############
+######D######
+#####...#####
+####.....####
+###...N...###
+##.........##
+##.........##
+###.......###
+####.....####
+#####...#####
+#####...#####
+#####.D.#####

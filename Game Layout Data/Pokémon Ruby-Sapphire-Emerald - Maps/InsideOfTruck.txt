@@ -1,0 +1,9 @@
+Inside Of Truck
+size: 5x5 steps | type: indoor
+warps: (4,1) -> MAP_DYNAMIC; (4,2) -> MAP_DYNAMIC; (4,3) -> MAP_DYNAMIC
+
+NS###
+S...D
+S...D
+N#N.D
+###S#

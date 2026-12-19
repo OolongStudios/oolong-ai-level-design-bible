@@ -1,0 +1,12 @@
+Rustboro City Mart
+size: 11x8 steps | type: indoor
+warps: (3,7) -> RustboroCity; (4,7) -> RustboroCity
+
+###########
+###########
+..#.....N..
+.N#.......#
+###...##N.#
+..N...##..#
+......##..#
+...DD......
