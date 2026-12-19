@@ -59,6 +59,16 @@ def main():
                                                          if a and not re.search(r'[*?:"<>|/\\]', a)) + "]", text)
         if fixed != text:
             note.write_text(fixed, encoding="utf8")
+    # Layout notes list their maps by name only (keeps bible.md small); on the website make each name a link.
+    for note in (content / "Game Layout Data").glob("*.md"):
+        text = note.read_text(encoding="utf8")
+        base = re.search(r"each is at `(\S+)/<Name>\.txt`", text)
+        if not base:
+            continue
+        def linked(m, base=base.group(1)):
+            names = [n.strip() for n in m.group(3).split(",")]
+            return f"- **{m.group(1)}** ({m.group(2)}): " + " · ".join(f"[{n}]({base}/{n}.txt)" for n in names)
+        note.write_text(re.sub(r"(?m)^- \*\*(.+?)\*\* \((\d+)\): (.+)$", linked, text), encoding="utf8")
     home = (content / "Home.md").read_text(encoding="utf8")
     (content / "index.md").write_text("---\ntitle: Oolong AI Level Design Bible\n---\n" + home.split("\n", 1)[1], encoding="utf8")
     (content / "Home.md").unlink()
