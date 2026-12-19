@@ -9,7 +9,7 @@ A small Python script (stdlib only, any engine) that runs [[Key-Aware Solvabilit
 **Use:** after laying out any [[Lock-and-Key]] graph: several key types counted apart, doors needing several things, tiered abilities, one-way drops and on/off switches like crystal blocks
 **Not for:** timing, combat or physics checks (can the jump be made); rooms only partly reachable without an ability: split them into two rooms first
 **Settings:** `python softlock_check.py level.json` · list every room in `rooms` (typos then fail loudly) · `gives` is picked up on first entry, and getting an item twice makes it tier 2 · `needs` is all of `item`, `item:2` (tier 2+) or `!switch` (switch off) · `uses` spends keys once, then the door stays open · `toggles` is a switch the player can hit any number of times, starting off · `start_items` is what the player already has · doors are two-way unless `one_way` · `warp_to` only if the game lets the player warp out from anywhere · exit code 0 only for SOLVABLE, so it can run in a build
-**Get it:** https://oolongstudios.github.io/oolong-ai-level-design-bible/ai/utilities/softlock-checker/softlock_check.py · examples (SOLVABLE / SOFTLOCK pairs): `drowned_belfry.json`, `drowned_belfry_softlock.json`, `crystal_tower.json`, `crystal_tower_softlock.json` in its `examples/` folder
+**Get it:** https://raw.githubusercontent.com/OolongStudios/oolong-ai-level-design-bible/main/Utilities/Softlock%20Checker/softlock_check.py (plain text; the site copy at …/ai/utilities/softlock-checker/ downloads as a file) · examples (SOLVABLE / SOFTLOCK pairs): `drowned_belfry.json`, `drowned_belfry_softlock.json`, `crystal_tower.json`, `crystal_tower_softlock.json` in its `examples/` folder
 
 ```json
 {"start": "Foyer", "goal": "Top",
