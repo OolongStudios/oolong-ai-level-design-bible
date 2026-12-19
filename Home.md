@@ -4,12 +4,19 @@ A vocabulary of named level design terms (algorithms, techniques, game examples,
 
 Engine-agnostic.
 
+## Online
+
+- Website: https://oolongstudios.github.io/oolong-ai-level-design-bible/
+- For AIs: `…/ai/bible.md` (everything), `…/ai/recipes/<recipe>.md` (one recipe plus its notes), `…/llms.txt` (index of both)
+
+Every push to `main` rebuilds and republishes both automatically (`.github/workflows/publish.yml`, website settings in `site/`).
+
 ## How to use it with an AI
 
 Give it a **recipe**. The build turns each recipe into one file that also contains every note the recipe uses, so the AI gets the definitions and settings, not just the names. For jobs no recipe covers yet, give it `bible.md` (every note in one file).
 
 ```text
-Read this first: <url>/Recipes/<recipe>.md
+Read this first: https://oolongstudios.github.io/oolong-ai-level-design-bible/ai/recipes/<recipe>.md
 
 Make <what> for my game:
 - <engine, size, feel, must-haves>

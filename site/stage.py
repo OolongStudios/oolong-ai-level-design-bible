@@ -1,0 +1,87 @@
+"""Prepares everything the website needs, from the vault.
+
+  python site/stage.py <content_dir> <ai_dir> <site_url>
+
+  <content_dir>  a copy of the notes for Quartz, with Home.md as the front page (index.md)
+  <ai_dir>       the AI files: bible.md, recipes/<recipe>.md, and llms.txt (an index of them)
+  <site_url>     e.g. https://oolongstudios.github.io/oolong-ai-level-design-bible
+
+Runs tools/build.py first, so a broken note stops the publish.
+"""
+import re
+import shutil
+import subprocess
+import sys
+import unicodedata
+from pathlib import Path
+
+VAULT = Path(__file__).resolve().parent.parent
+SKIP = {".git", ".github", ".obsidian", "_Templates", "tools", "site"}
+
+
+def slug(name):
+    plain = unicodedata.normalize("NFKD", name).encode("ascii", "ignore").decode()   # Pokémon -> Pokemon
+    return re.sub(r"[^a-z0-9]+", "-", plain.lower()).strip("-")
+
+
+def main():
+    content, ai, site_url = Path(sys.argv[1]), Path(sys.argv[2]), sys.argv[3].rstrip("/")
+
+    # 1) Check notes and build the AI files (fails the publish on any note error).
+    subprocess.run([sys.executable, str(VAULT / "tools" / "build.py")], check=True)
+    built = VAULT.parent / (VAULT.name + "_build")
+
+    # 2) Notes for Quartz.
+    if content.exists():
+        shutil.rmtree(content)
+    content.mkdir(parents=True)
+    for item in VAULT.iterdir():
+        if item.name in SKIP or item.name.startswith("."):
+            continue
+        if item.is_dir():
+            shutil.copytree(item, content / item.name)
+        elif item.suffix == ".md":
+            shutil.copy2(item, content / item.name)
+    # Quartz makes a redirect page per alias; drop aliases that can't be file names (like "Weighted A*").
+    # Only in this website copy: Obsidian and bible.md keep them.
+    for note in content.rglob("*.md"):
+        text = note.read_text(encoding="utf8")
+        fixed = re.sub(r"(?m)^aliases: \[(.*)\]$",
+                       lambda m: "aliases: [" + ", ".join(a for a in (x.strip() for x in m.group(1).split(","))
+                                                         if a and not re.search(r'[*?:"<>|/\\]', a)) + "]", text)
+        if fixed != text:
+            note.write_text(fixed, encoding="utf8")
+    home = (content / "Home.md").read_text(encoding="utf8")
+    (content / "index.md").write_text("---\ntitle: Oolong AI Level Design Bible\n---\n" + home.split("\n", 1)[1], encoding="utf8")
+    (content / "Home.md").unlink()
+
+    # 3) AI files, with URL-friendly names.
+    if ai.exists():
+        shutil.rmtree(ai)
+    (ai / "recipes").mkdir(parents=True)
+    shutil.copy2(built / "bible.md", ai / "bible.md")
+    recipes = []
+    for f in sorted((built / "Recipes").glob("*.md")):
+        shutil.copy2(f, ai / "recipes" / f"{slug(f.stem)}.md")
+        recipes.append((f.stem, f"{site_url}/ai/recipes/{slug(f.stem)}.md"))
+
+    lines = [
+        "# Oolong AI Level Design Bible",
+        "",
+        "> Named level design terms (algorithms, techniques, game examples, references, recipes) with the exact settings to use.",
+        "",
+        "Use the terms exactly as defined, including their Settings. If you use a technique that isn't defined, say so.",
+        "",
+        "## Everything",
+        "",
+        f"- [bible.md]({site_url}/ai/bible.md): every note in one file",
+        "",
+        "## Recipes (each includes every note it uses)",
+        "",
+    ] + [f"- [{name}]({url})" for name, url in recipes]
+    (ai / "llms.txt").write_text("\n".join(lines) + "\n", encoding="utf8")
+    print(f"Staged notes in {content} and {len(recipes)} recipes + bible.md + llms.txt in {ai}")
+
+
+if __name__ == "__main__":
+    main()
