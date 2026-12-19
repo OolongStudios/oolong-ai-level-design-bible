@@ -43,6 +43,9 @@ def main():
             (content / item.name).mkdir()
             for note in item.glob("*.md"):
                 shutil.copy2(note, content / item.name / note.name)
+            for pic in list(item.glob("*/*.svg")) + list(item.glob("*/*.png")):  # pictures the notes embed
+                (content / item.name / pic.parent.name).mkdir(exist_ok=True)
+                shutil.copy2(pic, content / item.name / pic.parent.name / pic.name)
         elif item.is_dir():
             shutil.copytree(item, content / item.name)
         elif item.suffix == ".md":

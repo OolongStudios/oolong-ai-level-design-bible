@@ -116,6 +116,8 @@ def main():
     missing = {}
     for note in notes:
         for link in re.findall(r"\[\[([^\]|]+)", note["body"] + " " + " ".join(note["combos"])):
+            if re.search(r"\.(svg|png|jpe?g|gif|webp|pdf)$", link.strip(), re.I):
+                continue  # an embedded picture, not a note
             if link.strip().lower() not in names:
                 missing.setdefault(link.strip(), []).append(note["name"])
 

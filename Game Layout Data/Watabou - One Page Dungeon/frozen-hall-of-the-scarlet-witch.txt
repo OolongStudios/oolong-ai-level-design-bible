@@ -1,0 +1,44 @@
+Frozen Hall of the Scarlet Witch
+Since the defeat of the Scarlet Witch the hall has changed hands many times. Currently it is overrun with eagles, which don't care about the past of the place.
+source: Watabou One Page Dungeon v1.2.7, seed 7, tags small: https://watabou.github.io/one-page-dungeon/?seed=7&tags=small
+size: 19x13 cells (1 cell = one 5-foot square), (x,y) from the top-left
+
+rooms:
+  R1: x 2, y 7, 3x5
+  R2: x 2, y 3, 3x3
+  R3: x 6, y 5, 2x1
+  R4: x 9, y 4, 2x3
+  R5: x 8, y 8, 3x2
+  R6: x 12, y 6, 6x5
+  R7: x 12, y 2, 3x3 (goal room)
+
+connections:
+  outside - R1: entrance stairs at (1,9)
+  R1 - R2: door at (3,6)
+  R2 - R3: archway at (5,5)
+  R3 - R4: door at (8,5)
+  R4 - R5: double door at (9,7)
+  R5 - R6: open doorway at (11,8)
+  R6 - R7: door at (13,5)
+  R7 - outside: exit stairs at (13,1)
+  R4 - R7: barrier drawn as a dotted line (bars or portcullis; unconfirmed) at (11,4)
+  R4 - R6: barrier drawn as a dotted line (bars or portcullis; unconfirmed) at (11,6)
+
+notes:
+  note 1 (R2): A crystalized body of a dwarf, a robe, a map of the hall and some gold nearby.
+  note 2 (R4): A battered double door on the southern wall of the small chamber.
+  note 3 (R5): An exotic flail hidden in a crevice of the wall.
+
+###################
+#############>#####
+############...####
+##...#######...####
+##...####..:...####
+##...'..+..##+#####
+###+#####..:......#
+##...####=##.ooooo#
+##...###...'......#
+#<...###...#......#
+##...#######.ooooo#
+##...##############
+###################
