@@ -21,7 +21,7 @@ An interconnected map where new abilities reopen old areas.
 Towns linked by routes and caves; progress gated by abilities, items and story events.
 **Use:** Town Hub · Route Connector · Connector Cave · Ability Gate · Item Gate · Story Gate · Boss Gate · Ability Re-Opening · Seen-But-Locked Item
 **Settings:** every town has heal + shop · a connector cave every 2–3 towns · each ability opens ≥ 2 old areas · gates visible before they're passable
-**Combos:** Pokémon Red-Blue - Kanto, Pokémon-Style Route
+**Combos:** Pokémon Red-Blue - Kanto, Pokémon-Style Route, Pokémon Red-Blue - Maps, Pokémon Ruby-Sapphire-Emerald - Maps
 
 ### Open World Region (aka Open World Zone)
 A large open area that pulls the player between points of interest without forcing an order.
@@ -39,7 +39,7 @@ A natural cave system that is fully connected and readable.
 A themed path between two places, paced with fights, choices, and promises to come back.
 **Use:** Route Connector · Route Landmark · Encounter Zone · Trainer Line-of-Sight · One-Way Ledge · Side Pocket · Seen-But-Locked Item · Gatehouse
 **Settings:** 1 landmark per route · 2–4 trainers · ≥ 1 side pocket · ≥ 1 seen-but-locked item after the first ability · ledges point toward the destination
-**Combos:** Pokémon Red-Blue - Kanto
+**Combos:** Pokémon Red-Blue - Kanto, Pokémon Red-Blue - Maps, Pokémon Ruby-Sapphire-Emerald - Maps
 
 ### Roguelike Floor (aka Procedural Dungeon Floor)
 A procedurally generated floor that is always completable, with optional risk and reward.
@@ -57,13 +57,13 @@ A dangerous zone that winds outward and keeps opening shortcuts back to a rest p
 The first town: safe, small, and pointing clearly toward the first route.
 **Use:** Town Hub · District · Landmark · Story Gate · Gatehouse · Environmental Storytelling
 **Settings:** one exit open at first · the open exit is obvious · every building has a reason to enter
-**Combos:** Town Hub
+**Combos:** Town Hub, Pokémon Red-Blue - Maps, Pokémon Ruby-Sapphire-Emerald - Maps
 
 ### Zelda-Style Dungeon (aka Zelda Dungeon)
 A themed dungeon of small keys, one big key, one new item that solves its puzzles, and a boss.
 **Use:** Lock-and-Key · Key Gate · Switch Gate · Hub-and-Spoke · Shortcut Loop · Boss Gate · Safe Room · Key-Aware Solvability Check
 **Settings:** the new item is found mid-dungeon and needed after that · the big key opens the boss door · small keys can't be spent into a softlock
-**Combos:** Zelda - A Link to the Past, Boss Keys
+**Combos:** Zelda - A Link to the Past, Boss Keys, The Legend of Zelda - Dungeon Graphs (VGLC), Zelda - A Link to the Past - Dungeon Graphs (VGLC), Zelda - Link's Awakening - Dungeon Graphs (VGLC), The Legend of Zelda - Dungeon Maps (VGLC)
 
 ## Techniques
 
@@ -72,13 +72,13 @@ An obstacle only a movement ability gets past: a tree to cut, water to surf, a w
 **Use:** order progress; give new abilities somewhere to matter
 **Not for:** one-off locks → Key Gate
 **Settings:** show the obstacle before the player has the ability · each ability opens ≥ 2 places
-**Combos:** Ability Re-Opening, Seen-But-Locked Item
+**Combos:** Ability Re-Opening, Seen-But-Locked Item, Pokémon Red-Blue - Maps, Pokémon Ruby-Sapphire-Emerald - Maps
 
 ### Ability Re-Opening (aka Backtracking Unlock, Metroidvania Gating)
 Each new ability opens new paths in places the player has already been.
 **Use:** making a world feel denser instead of just longer
 **Settings:** each ability opens ≥ 2 old places · old areas show the obstacles from the first visit
-**Combos:** Ability Gate, Seen-But-Locked Item
+**Combos:** Ability Gate, Seen-But-Locked Item, Pokémon Red-Blue - Maps, Pokémon Ruby-Sapphire-Emerald - Maps
 
 ### Arena Lock-In (aka Locked Arena, Room Lock)
 Doors close when a fight starts and open when it's won.
@@ -90,7 +90,7 @@ Doors close when a fight starts and open when it's won.
 Progress past this point requires beating a boss.
 **Use:** marking the end of a chapter, dungeon or region
 **Settings:** a Safe Room right before it · a shortcut back to it from the last checkpoint
-**Combos:** Safe Room, Arena Lock-In
+**Combos:** Safe Room, Arena Lock-In, The Legend of Zelda - Dungeon Graphs (VGLC)
 
 ### Breadcrumbing (aka Breadcrumbs, Item Trail)
 A trail of small pickups or details that leads the player the way you want.
@@ -120,7 +120,7 @@ A drop the player survives but can't climb back up.
 A short cave that is the only way between two areas, working as a mini dungeon.
 **Use:** breaking up surface routes; a step up in challenge
 **Settings:** a clear way through, with optional branches · a Rest Stop or town nearby on at least one side
-**Combos:** Route Connector, Rest Stop
+**Combos:** Route Connector, Rest Stop, Pokémon Red-Blue - Maps, Pokémon Ruby-Sapphire-Emerald - Maps
 
 ### Cover Layout (aka Cover Placement)
 Placing objects that block shots so fights have positions to move between.
@@ -132,7 +132,7 @@ Placing objects that block shots so fights have positions to move between.
 The shortest route through a level that completes it; everything else is optional.
 **Use:** planning length and pacing; checking the main way is readable
 **Settings:** design and test this first · optional content branches off it
-**Combos:** Side Pocket, Breadcrumbing
+**Combos:** Side Pocket, Breadcrumbing, Watabou - One Page Dungeon
 
 ### Cyclic Dungeon (aka Cycles, Cyclic Generation, Unexplored Style)
 Build dungeons from loops instead of trees: a goal and its obstacle sit on a loop, so the way back is new ground.
@@ -144,7 +144,7 @@ Build dungeons from loops instead of trees: a goal and its obstacle sit on a loo
 Every dead end holds something: loot, lore, a view or a shortcut.
 **Use:** making exploration feel worth it
 **Settings:** no empty dead ends
-**Combos:** Side Pocket
+**Combos:** Side Pocket, Pokémon Red-Blue - Maps
 
 ### District (aka Quarter, Ward, Zone Identity)
 An area with a unified look and feel: materials, colours, sound, light.
@@ -157,7 +157,7 @@ A visible area where fights can start, like tall grass, dark water or deep cave 
 **Use:** letting players choose risk by walking in or around it
 **Not for:** safe areas → Town Hub
 **Settings:** make the edges obvious · usually offer a way around, except where the route wants to force a fight
-**Combos:** Route Connector, Trainer Line-of-Sight
+**Combos:** Route Connector, Trainer Line-of-Sight, Pokémon Red-Blue - Maps, Pokémon Ruby-Sapphire-Emerald - Maps
 
 ### Environmental Storytelling (aka Environmental Narrative)
 The space itself tells what happened: arranged objects, damage, notes, bodies, light.
@@ -177,7 +177,7 @@ Show a place, enemy or obstacle before the player meets it properly.
 ### Gatehouse (aka Route Gate, Checkpoint Building)
 A small building where a route meets a town, marking the change of area.
 **Use:** clean area transitions; a natural spot for a story gate or guard
-**Combos:** Story Gate, Town Hub
+**Combos:** Story Gate, Town Hub, Pokémon Red-Blue - Maps
 
 ### Height Tiers (aka Verticality, High Ground, Three Tiers)
 Spaces built on low, mid and high levels, with the high ground giving an advantage.
@@ -195,20 +195,20 @@ A central space with several branches leading off it, each coming back to the hu
 An obstacle cleared by using one specific item on it, like waking a sleeping blocker with a flute.
 **Use:** one-off obstacles tied to a quest or side task
 **Not for:** reusable movement → Ability Gate
-**Combos:** Lock-and-Key, Story Gate
+**Combos:** Lock-and-Key, Story Gate, Pokémon Red-Blue - Maps
 
 ### Key Gate (aka Locked Door, Small Key Door, Big Key Door)
 A door opened by a key item. Small keys are used up and open any small-key door; a big key opens one special door.
 **Use:** room-by-room order inside a dungeon
 **Not for:** world-wide progress → Ability Gate
 **Settings:** with consumable keys, check that spending them on optional doors can't strand the player
-**Combos:** Lock-and-Key
+**Combos:** Lock-and-Key, The Legend of Zelda - Dungeon Graphs (VGLC), Doom (VGLC)
 
 ### Kishōtenketsu (aka Teach-Test-Twist, Four-Act Level)
 A four-step structure for a mechanic: introduce it, develop it, twist it, conclude.
 **Use:** levels built around one mechanic
 **Settings:** introduce safely · develop with harder uses · twist it in an unexpected way · finish with a harder combined test
-**Combos:** Themed Route
+**Combos:** Themed Route, Super Mario Bros (VGLC)
 
 ### Landmark (aka Navigation Landmark)
 A unique, recognisable object players use to orient themselves (one of Kevin Lynch's five city elements).
@@ -232,14 +232,14 @@ The brightest or most contrasting light marks where to go; background stays dark
 Progress is blocked by locks, and the matching keys are found elsewhere; this sets the order a space is explored in.
 **Use:** any dungeon or world with designed progression
 **Settings:** every key must be reachable without opening its own lock · key 2–5 rooms from its lock · check with Key-Aware Solvability Check
-**Combos:** Key Gate, Ability Gate, Key-Aware Solvability Check, Graph Grammar
+**Combos:** Key Gate, Ability Gate, Key-Aware Solvability Check, Graph Grammar, The Legend of Zelda - Dungeon Graphs (VGLC), Zelda - A Link to the Past - Dungeon Graphs (VGLC), Zelda - Link's Awakening - Dungeon Graphs (VGLC)
 
 ### One-Way Ledge (aka Ledge, Hop-Down)
 A short drop the player can hop down but never climb back up.
 **Use:** push players toward the destination; make fast return paths
 **Not for:** areas the player must revisit on foot → Route Fork
 **Settings:** ledges point toward the next town · never trap the player away from a heal point
-**Combos:** Route Connector, Shortcut Loop
+**Combos:** Route Connector, Shortcut Loop, Pokémon Red-Blue - Maps, Pokémon Ruby-Sapphire-Emerald - Maps
 
 ### Prospect-Refuge (aka Prospect and Refuge, Appleton)
 People feel safe where they can see out without being seen (refuge) and are drawn to open views (prospect).
@@ -250,27 +250,27 @@ People feel safe where they can see out without being seen (refuge) and are draw
 Healing or safety partway along a long route or before a hard area.
 **Use:** long routes and the approach to caves or bosses
 **Settings:** placed before difficulty spikes, not after
-**Combos:** Safe Room, Breather Room
+**Combos:** Safe Room, Breather Room, Pokémon Red-Blue - Maps
 
 ### Route Connector (aka Route)
 A path between two places that has its own identity: a theme, its own encounters, one landmark.
 **Use:** linking towns, caves and dungeons on a world map
 **Not for:** empty corridors with nothing to do → shorten it or add a Side Pocket
 **Settings:** one theme per route · one Route Landmark · the next destination hinted from the start
-**Combos:** Route Landmark, Town Hub, Encounter Zone
+**Combos:** Route Landmark, Town Hub, Encounter Zone, Pokémon Red-Blue - Maps, Pokémon Ruby-Sapphire-Emerald - Maps
 
 ### Route Fork (aka Split Path, Branch and Rejoin)
 The path splits into two ways that rejoin later.
 **Use:** choice without a second destination: easy vs. hard, fights vs. items
 **Not for:** real choices of where to go next → Hub-and-Spoke
 **Settings:** both ways visibly different · they rejoin before the next major place
-**Combos:** Route Connector, Side Pocket
+**Combos:** Route Connector, Side Pocket, Pokémon Red-Blue - Maps, Pokémon Ruby-Sapphire-Emerald - Maps
 
 ### Route Landmark (aka Route Feature)
 The one memorable feature of a route: a bridge, a tower, a lake, a wreck.
 **Use:** making each route easy to remember and talk about ("the bridge route")
 **Settings:** one per route · visible from the route's entrance where possible
-**Combos:** Route Connector, Landmark
+**Combos:** Route Connector, Landmark, Pokémon Red-Blue - Maps, Pokémon Ruby-Sapphire-Emerald - Maps
 
 ### Safe Room (aka Save Room, Pre-Boss Room)
 A guaranteed safe space, often with saving or healing, especially right before a boss.
@@ -282,13 +282,13 @@ A guaranteed safe space, often with saving or healing, especially right before a
 Intensity rises in steps, drops for a breather, then rises higher than before.
 **Use:** pacing fights and challenges through a level
 **Settings:** a breather after every peak · each peak higher than the last · biggest peak near the end
-**Combos:** Breather Room, Boss Gate
+**Combos:** Breather Room, Boss Gate, Super Mario Bros (VGLC)
 
 ### Seen-But-Locked Item (aka Visible Unreachable Item, Promise of Return)
 Loot the player can see but not reach yet: across water, behind a tree, on a high ledge.
 **Use:** planting a reason to come back after getting a new ability
 **Settings:** the obstacle hints at the ability that solves it
-**Combos:** Ability Gate, Ability Re-Opening
+**Combos:** Ability Gate, Ability Re-Opening, Pokémon Red-Blue - Maps, Pokémon Ruby-Sapphire-Emerald - Maps
 
 ### Shortcut Loop (aka Shortcut, Loop-Back, Unlockable Shortcut)
 A long path out ends at a one-way door, lift or drop that opens straight back to an earlier hub.
@@ -301,7 +301,7 @@ A long path out ends at a one-way door, lift or drop that opens straight back to
 A short optional branch off the main path that holds an item, secret or view.
 **Use:** rewarding curiosity without slowing the main path
 **Settings:** always worth the detour · no longer than a short walk
-**Combos:** Dead-End Reward, Seen-But-Locked Item
+**Combos:** Dead-End Reward, Seen-But-Locked Item, Pokémon Red-Blue - Maps, Pokémon Ruby-Sapphire-Emerald - Maps
 
 ### Sightline Break (aka Occluder, S-Bend, Airlock)
 A bend, wall or ridge that blocks the view ahead.
@@ -331,20 +331,20 @@ A barrier opened by a switch somewhere else.
 A route built around one mechanic: a cycling road, a water route, a fog route, a hedge maze.
 **Use:** variety across a world map; teaching or testing a mechanic
 **Settings:** one mechanic per route · introduce it safely before testing it
-**Combos:** Route Connector
+**Combos:** Route Connector, Pokémon Red-Blue - Maps, Pokémon Ruby-Sapphire-Emerald - Maps
 
 ### Town Hub (aka Town, Safe Hub)
 A safe place where routes meet: heal, shop, story, and the next goal.
 **Use:** reset tension between routes and caves; point the way onward
 **Not for:** danger zones → Encounter Zone
 **Settings:** heal + shop in every town · 2–4 exits · next goal visible or told on arrival
-**Combos:** Route Connector, Story Gate, Gatehouse
+**Combos:** Route Connector, Story Gate, Gatehouse, Pokémon Red-Blue - Maps, Pokémon Ruby-Sapphire-Emerald - Maps
 
 ### Trainer Line-of-Sight (aka Sightline Trigger, Vision Cone Enemy)
 Fixed enemies who engage when the player steps into their straight line of view.
 **Use:** turning paths into readable puzzles of which fights to take
 **Settings:** the line is visible or easy to guess · at least some fights avoidable by routing around
-**Combos:** Encounter Zone, Shadowcasting
+**Combos:** Encounter Zone, Shadowcasting, Pokémon Red-Blue - Maps, Pokémon Ruby-Sapphire-Emerald - Maps
 
 ### Vista Reveal (aka Vista, Reveal)
 Show the player a distant goal before they can reach it, framed so it reads instantly.
@@ -451,7 +451,7 @@ while queue:
             seen.add((door.target, k)); queue.append((door.target, k))
 return SOFTLOCK
 ```
-**Combos:** Lock-and-Key, Graph Grammar
+**Combos:** Lock-and-Key, Graph Grammar, The Legend of Zelda - Dungeon Graphs (VGLC), Zelda - A Link to the Past - Dungeon Graphs (VGLC)
 
 ### L-System (aka Lindenmayer System)
 Grow branching shapes by repeatedly rewriting a string with rules, then drawing it.
@@ -555,7 +555,7 @@ A huge interconnected underground world; the map for each area must be bought, s
 ### Pokémon Red-Blue - Kanto (aka Kanto, Pokémon Red, Pokémon Blue)
 Towns linked by routes and caves; progress gated by badges, HM abilities, items, and story events.
 **Point at it for:** "a world map where abilities open the way forward"
-**Combos:** Monster-Collector Region, Pokémon-Style Route
+**Combos:** Monster-Collector Region, Pokémon-Style Route, Pokémon Red-Blue - Maps
 
 ### Spelunky
 Each level is a small grid of hand-made room templates along a random guaranteed path.
@@ -570,7 +570,7 @@ One interconnected world where each new ability opens paths in areas already vis
 ### Zelda - A Link to the Past (aka A Link to the Past, ALttP)
 Dungeons built around small keys, one big key, one new item, and a boss; a Light World and Dark World on the same map.
 **Point at it for:** "dungeons where the new item opens the way to the boss"
-**Combos:** Zelda-Style Dungeon, Lock-and-Key, Key Gate
+**Combos:** Zelda-Style Dungeon, Lock-and-Key, Key Gate, Zelda - A Link to the Past - Dungeon Graphs (VGLC)
 
 ## Game Layout Data
 
@@ -1199,11 +1199,12 @@ Free online book on blockout, metrics, sightlines and lighting: https://book.lev
 ### Video Game Level Corpus (aka VGLC)
 Real levels from classic games (Super Mario Bros., The Legend of Zelda, Doom, Lode Runner, Kid Icarus and more) as text tile grids and graphs, MIT-licensed: https://github.com/TheVGLC/TheVGLC
 **Use:** the source of most of Game Layout Data; go here for the games not imported (Lode Runner, Kid Icarus, Mega Man, Rainbow Islands, Super Mario Land, Doom 2)
-**Combos:** Zelda - A Link to the Past
+**Combos:** Zelda - A Link to the Past, The Legend of Zelda - Dungeon Graphs (VGLC), Super Mario Bros (VGLC), Doom (VGLC)
 
 ### Watabou Generators (aka Watabou, One Page Dungeon)
 Free online generators for cities, villages and one-page dungeons: https://watabou.github.io
 **Use:** reference layouts to show an AI or trace from
+**Combos:** Watabou - One Page Dungeon
 
 ### WaveFunctionCollapse Repo (aka Maxim Gumin)
 Maxim Gumin's original WFC implementation and examples: https://github.com/mxgmn/WaveFunctionCollapse

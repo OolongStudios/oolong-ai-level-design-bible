@@ -3,7 +3,7 @@ type: technique
 place: [route, cave, overworld, dungeon]
 context: [combat, exploration]
 aliases: [Tall Grass, Random Encounter Area]
-combos: ["[[Route Connector]]", "[[Trainer Line-of-Sight]]"]
+combos: ["[[Route Connector]]", "[[Trainer Line-of-Sight]]", "[[Pokémon Red-Blue - Maps]]", "[[Pokémon Ruby-Sapphire-Emerald - Maps]]"]
 ---
 A visible area where fights can start, like tall grass, dark water or deep cave floor.
 **Use:** letting players choose risk by walking in or around it
