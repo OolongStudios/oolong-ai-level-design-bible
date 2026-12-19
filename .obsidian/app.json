@@ -1,6 +1,7 @@
 {
   "userIgnoreFilters": [
-    "tools/"
+    "tools/",
+    "ai/"
   ],
   "newFileLocation": "current",
   "alwaysUpdateLinks": true,

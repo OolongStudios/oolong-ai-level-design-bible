@@ -1,6 +1,7 @@
 # Publishes the bible on every push to main:
 #   website (Quartz)  https://oolongstudios.github.io/oolong-ai-level-design-bible/
 #   AI files          .../ai/bible.md, .../ai/recipes/<recipe>.md, .../llms.txt
+# and commits a rebuilt ai/bible.md back to main if the push changed notes without it.
 name: Publish
 
 on:
@@ -9,7 +10,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write   # only to commit a rebuilt ai/bible.md
   pages: write
   id-token: write
 
@@ -47,6 +48,18 @@ jobs:
 
       - name: Check notes and stage the site + AI files
         run: python bible/site/stage.py stage/content stage/ai "$SITE_URL"
+
+      - name: Commit ai/bible.md if it is out of date
+        working-directory: bible
+        continue-on-error: true   # never block the publish over this
+        run: |
+          if [ -n "$(git status --porcelain -- ai/bible.md)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add ai/bible.md
+            git commit -m "Rebuild ai/bible.md"
+            git push
+          fi
 
       - name: Build the website
         working-directory: quartz

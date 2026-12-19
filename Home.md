@@ -7,7 +7,9 @@ Engine-agnostic.
 ## Online
 
 - Website: https://oolongstudios.github.io/oolong-ai-level-design-bible/
+- Source on GitHub: [OolongStudios/oolong-ai-level-design-bible](https://github.com/OolongStudios/oolong-ai-level-design-bible)
 - For AIs: `…/ai/bible.md` (everything), `…/ai/recipes/<recipe>.md` (one recipe plus its notes), `…/llms.txt` (index of both)
+- Raw from GitHub: https://raw.githubusercontent.com/OolongStudios/oolong-ai-level-design-bible/main/ai/bible.md
 
 Every push to `main` rebuilds and republishes both automatically (`.github/workflows/publish.yml`, website settings in `site/`).
 
@@ -66,4 +68,6 @@ This checks every note (type, tags, required lines), then rebuilds `OolongAILeve
 - `Recipes/<recipe>.md`: the recipe plus the full text of every note it uses
 - `bible.md`: every note in one file
 
-That folder is generated. Never edit it: edit the notes and rebuild.
+It also copies `bible.md` to `ai/bible.md` in the vault, so the repo has it too. Commit it with your note changes (the publish workflow commits it if you forget).
+
+These files are generated. Never edit them: edit the notes and rebuild.

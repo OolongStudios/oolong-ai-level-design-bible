@@ -16,7 +16,7 @@ import unicodedata
 from pathlib import Path
 
 VAULT = Path(__file__).resolve().parent.parent
-SKIP = {".git", ".github", ".obsidian", "_Templates", "tools", "site"}
+SKIP = {".git", ".github", ".obsidian", "_Templates", "tools", "site", "ai", "README.md"}   # ai/ = committed bible.md, README.md = the GitHub front page
 
 
 def slug(name):
@@ -87,6 +87,8 @@ def main():
         "> Named level design terms (algorithms, techniques, game examples, references, recipes) with the exact settings to use.",
         "",
         "Use the terms exactly as defined, including their Settings. If you use a technique that isn't defined, say so.",
+        "",
+        "Source (the notes, on GitHub): https://github.com/OolongStudios/oolong-ai-level-design-bible",
         "",
         "## Everything",
         "",

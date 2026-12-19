@@ -1,6 +1,8 @@
 """Checks every bible note and builds what the AI reads, in the _build folder next to the vault:
   Recipes/<recipe>.md  the recipe plus the full text of every note it uses
   bible.md             every note in one file
+and copies bible.md to ai/bible.md in the vault, so it is in the repo too (readable on GitHub).
+Commit ai/bible.md with your note changes; the publish workflow commits it if you forget.
 
 Run from anywhere:  python tools/build.py
 Exit code 1 if any note has an error (the output is still built from the valid notes).
@@ -12,6 +14,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT.parent / (ROOT.name + "_build")   # outside the vault, never edited by hand
+REPO_COPY = ROOT / "ai" / "bible.md"          # committed copy of bible.md, never edited by hand
 NOTE_FOLDERS = ["Recipes", "Techniques", "Algorithms", "Game Examples", "Game Layout Data", "References"]
 TYPE_ORDER = ["recipe", "technique", "algorithm", "game-example", "game-layout-data", "reference"]
 TYPE_TITLE = {"recipe": "Recipes", "technique": "Techniques", "algorithm": "Algorithms",
@@ -170,8 +173,10 @@ def main():
         write(out_dir / "Recipes" / f"{r['name']}.md", lines)
 
     write(out_dir / "bible.md", ["# Level Design Bible", "", *header] + grouped(notes))
+    REPO_COPY.parent.mkdir(exist_ok=True)
+    shutil.copyfile(out_dir / "bible.md", REPO_COPY)
 
-    print(f"{len(notes)} notes. Built {len(recipes)} recipe file(s) + bible.md in {OUT}")
+    print(f"{len(notes)} notes. Built {len(recipes)} recipe file(s) + bible.md in {OUT}, copied bible.md to {REPO_COPY}")
     if missing:
         print(f"\nNot written yet ({len(missing)}), linked from:")
         for link in sorted(missing, key=str.lower):
