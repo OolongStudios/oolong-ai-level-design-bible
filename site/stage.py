@@ -59,6 +59,13 @@ def main():
                                                          if a and not re.search(r'[*?:"<>|/\\]', a)) + "]", text)
         if fixed != text:
             note.write_text(fixed, encoding="utf8")
+    # Quartz doesn't show properties, so show each note's combos as links at the end of the page.
+    for note in content.rglob("*.md"):
+        text = note.read_text(encoding="utf8")
+        m = re.search(r"(?m)^combos: \[(.*)\]$", text)
+        links = re.findall(r'"\[\[([^\]]+)\]\]"', m.group(1)) if m else []
+        if links:
+            note.write_text(text.rstrip("\n") + "\n\n**Combos:** " + " · ".join(f"[[{l}]]" for l in links) + "\n", encoding="utf8")
     # Layout notes list their maps by name only (keeps bible.md small); on the website make each name a link.
     for note in (content / "Game Layout Data").glob("*.md"):
         text = note.read_text(encoding="utf8")
