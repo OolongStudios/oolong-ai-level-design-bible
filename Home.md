@@ -29,7 +29,7 @@ Make <what> for my game:
 | `Algorithms/` | Named procedural methods, with Settings, and pseudocode for the tricky ones |
 | `Techniques/` | Things a level designer does or knows: routes, hubs, loops, gates (named "… Gate"), reveals, pacing, design ideas |
 | `Game Examples/` | Real games and levels to point at ("make it like X") |
-| `Game Layout Data/` | Datasets of actual level layouts: tile grids, maps, room graphs |
+| `Game Layout Data/` | Real level layouts from shipped games as raw text files (tile grids, room graphs). One note per game (legend, format, file list) plus a folder of its level files |
 | `References/` | Resources to consult: generators, tools, sites, books, big docs and PDFs |
 | `Recipes/` | Tested combos for a job |
 | `_Templates/` | The blank note template |

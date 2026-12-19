@@ -18,7 +18,7 @@ TYPE_TITLE = {"recipe": "Recipes", "technique": "Techniques", "algorithm": "Algo
               "game-example": "Game Examples",
               "game-layout-data": "Game Layout Data", "reference": "References"}
 NEEDS_SETTINGS = {"algorithm", "recipe"}
-NEEDS_LINK = {"reference", "game-layout-data"}
+NEEDS_LINK = {"reference"}
 
 
 def read_tags():
@@ -99,6 +99,12 @@ def main():
                 errors.append(f"{rel}: first line must be the one-line definition")
             if note["type"] in NEEDS_LINK and not re.search(r"https?://", note["body"]):
                 errors.append(f"{rel}: {note['type']} notes need a link (https://...)")
+            if note["type"] == "game-layout-data":
+                data = path.parent / path.stem
+                if "**Legend:**" not in note["body"]:
+                    errors.append(f"{rel}: game-layout-data notes need a **Legend:** line")
+                if not data.is_dir() or not any(data.glob("*.txt")):
+                    errors.append(f"{rel}: needs a folder '{path.stem}' next to it with the level .txt files")
             if note["type"] in NEEDS_SETTINGS and "**Settings:**" not in note["body"]:
                 errors.append(f"{rel}: {note['type']} notes need a **Settings:** line")
             notes.append(note)

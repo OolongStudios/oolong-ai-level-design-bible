@@ -38,7 +38,12 @@ def main():
     for item in VAULT.iterdir():
         if item.name in SKIP or item.name.startswith("."):
             continue
-        if item.is_dir():
+        if item.name == "Game Layout Data":
+            # Only the notes go on the website; the raw level files are served under ai/layouts/.
+            (content / item.name).mkdir()
+            for note in item.glob("*.md"):
+                shutil.copy2(note, content / item.name / note.name)
+        elif item.is_dir():
             shutil.copytree(item, content / item.name)
         elif item.suffix == ".md":
             shutil.copy2(item, content / item.name)
@@ -65,6 +70,17 @@ def main():
         shutil.copy2(f, ai / "recipes" / f"{slug(f.stem)}.md")
         recipes.append((f.stem, f"{site_url}/ai/recipes/{slug(f.stem)}.md"))
 
+    layout_dir = VAULT / "Game Layout Data"
+    layouts = []
+    (ai / "layouts").mkdir()
+    shutil.copy2(layout_dir / "VGLC-LICENSE.txt", ai / "layouts" / "VGLC-LICENSE.txt")
+    for note in sorted(layout_dir.glob("*.md")):
+        dest = ai / "layouts" / slug(note.stem)
+        shutil.copytree(layout_dir / note.stem, dest)
+        body = note.read_text(encoding="utf8").split("---", 2)[2].strip()
+        (dest / "README.md").write_text(f"# {note.stem}\n\n{body}\n", encoding="utf8")
+        layouts.append((note.stem, f"{site_url}/ai/layouts/{slug(note.stem)}/README.md"))
+
     lines = [
         "# Oolong AI Level Design Bible",
         "",
@@ -78,9 +94,13 @@ def main():
         "",
         "## Recipes (each includes every note it uses)",
         "",
-    ] + [f"- [{name}]({url})" for name, url in recipes]
+    ] + [f"- [{name}]({url})" for name, url in recipes] + [
+        "",
+        "## Game layout data (real levels as raw text; each README has the legend and links to every level file)",
+        "",
+    ] + [f"- [{name}]({url})" for name, url in layouts]
     (ai / "llms.txt").write_text("\n".join(lines) + "\n", encoding="utf8")
-    print(f"Staged notes in {content} and {len(recipes)} recipes + bible.md + llms.txt in {ai}")
+    print(f"Staged notes in {content} and {len(recipes)} recipes, {len(layouts)} layout sets, bible.md + llms.txt in {ai}")
 
 
 if __name__ == "__main__":

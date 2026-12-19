@@ -9,7 +9,7 @@ The allowed values for each property. To add one, add a row here, then use it in
 | `algorithm` | A named procedural method |
 | `technique` | Something a level designer does or knows: a layout move, a progression trick, a design idea |
 | `game-example` | A real game or level to point at ("make it like X") |
-| `game-layout-data` | A dataset of real or generated level layouts (tile grids, maps, room graphs) |
+| `game-layout-data` | Real level layouts from shipped games as raw text (tile grids, room graphs), with a legend |
 | `reference` | A resource to consult: a generator, tool, site, book, big doc or PDF |
 | `recipe` | A tested combo for a job |
 
@@ -27,6 +27,8 @@ What you're building.
 | `interior` | The inside of a building |
 | `arena` | A contained fight space |
 | `puzzle` | A space built around a puzzle |
+| `stage` | A linear action level, like a platformer level |
+| `track` | A racing course |
 
 ## context
 
