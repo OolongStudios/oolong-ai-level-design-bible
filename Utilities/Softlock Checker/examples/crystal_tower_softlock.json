@@ -1,0 +1,23 @@
+{
+  "start": "Foyer",
+  "goal": "Top",
+  "rooms": {
+    "Foyer": {"gives": ["red_key"]},
+    "Armory": {"gives": ["boots", "blue_key"]},
+    "Garden": {"gives": ["boots"]},
+    "Ledge": {},
+    "Vault": {"toggles": ["crystal"]},
+    "Upper": {"toggles": ["crystal"]},
+    "Drop": {},
+    "Top": {}
+  },
+  "doors": [
+    {"from": "Foyer", "to": "Armory", "uses": "red_key"},
+    {"from": "Armory", "to": "Garden", "needs": ["boots"]},
+    {"from": "Garden", "to": "Ledge", "needs": ["boots:2"]},
+    {"from": "Ledge", "to": "Vault", "uses": "blue_key", "needs": ["boots:2"]},
+    {"from": "Vault", "to": "Upper", "needs": ["crystal"]},
+    {"from": "Upper", "to": "Drop", "one_way": true},
+    {"from": "Drop", "to": "Top", "needs": ["!crystal"]}
+  ]
+}

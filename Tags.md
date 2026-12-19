@@ -12,6 +12,7 @@ The allowed values for each property. To add one, add a row here, then use it in
 | `game-layout-data` | Level layouts as raw data (tile grids, room graphs) with a legend: real levels from shipped games, or examples from well-known generators |
 | `reference` | A resource to consult: a generator, tool, site, book, big doc or PDF |
 | `recipe` | A tested combo for a job |
+| `utility` | A small ready-made tool (script plus examples) that checks or builds levels with the bible's terms |
 
 ## place
 

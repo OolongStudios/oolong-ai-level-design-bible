@@ -1,0 +1,30 @@
+{
+  "start": "Entrance",
+  "goal": "Boss",
+  "rooms": {
+    "Entrance": {},
+    "Hub": {},
+    "West": {"gives": ["small_key"]},
+    "East": {},
+    "Arena": {"gives": ["hook"]},
+    "ChasmNear": {},
+    "ChasmFar": {"gives": ["small_key", "lever"]},
+    "BigKeyRoom": {"gives": ["big_key"]},
+    "Treasure": {},
+    "SafeRoom": {},
+    "Boss": {}
+  },
+  "doors": [
+    {"from": "Entrance", "to": "Hub"},
+    {"from": "Hub", "to": "West"},
+    {"from": "Hub", "to": "East", "uses": "small_key"},
+    {"from": "East", "to": "Arena"},
+    {"from": "Arena", "to": "ChasmNear"},
+    {"from": "ChasmNear", "to": "ChasmFar", "needs": ["hook"]},
+    {"from": "ChasmFar", "to": "BigKeyRoom", "needs": ["lever"]},
+    {"from": "BigKeyRoom", "to": "Hub", "one_way": true},
+    {"from": "ChasmFar", "to": "Treasure", "uses": "small_key"},
+    {"from": "Hub", "to": "SafeRoom", "needs": ["big_key"]},
+    {"from": "SafeRoom", "to": "Boss"}
+  ]
+}

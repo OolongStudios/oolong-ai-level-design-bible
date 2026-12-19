@@ -34,6 +34,7 @@ Make <what> for my game:
 | `Game Layout Data/` | Real level layouts from shipped games as raw text files (tile grids, room graphs). One note per game (legend, format, file list) plus a folder of its level files |
 | `References/` | Resources to consult: generators, tools, sites, books, big docs and PDFs |
 | `Recipes/` | Tested combos for a job |
+| `Utilities/` | Small ready-made tools. One note per tool (how to run it) plus a folder of its files, served at `…/ai/utilities/<tool>/` |
 | `_Templates/` | The blank note template |
 | `tools/` | The build script (hidden in Obsidian) |
 
@@ -41,7 +42,7 @@ Make <what> for my game:
 
 ```markdown
 ---
-type: algorithm | technique | game-example | game-layout-data | reference | recipe
+type: algorithm | technique | game-example | game-layout-data | reference | recipe | utility
 place: [values from Tags]
 context: [values from Tags]
 aliases: [short names]           # optional
@@ -50,7 +51,7 @@ combos: ["[[Used Together]]"]    # optional
 One-line definition.
 **Use:** when to reach for it
 **Not for:** when not to → [[Alternative]]
-**Settings:** exact values (algorithms and recipes only)
+**Settings:** exact values (algorithms, recipes and utilities only)
 ```
 
 - Keep each note to about five lines, plus pseudocode for algorithms that need it.

@@ -15,12 +15,12 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT.parent / (ROOT.name + "_build")   # outside the vault, never edited by hand
 REPO_COPY = ROOT / "ai" / "bible.md"          # committed copy of bible.md, never edited by hand
-NOTE_FOLDERS = ["Recipes", "Techniques", "Algorithms", "Game Examples", "Game Layout Data", "References"]
-TYPE_ORDER = ["recipe", "technique", "algorithm", "game-example", "game-layout-data", "reference"]
+NOTE_FOLDERS = ["Recipes", "Techniques", "Algorithms", "Game Examples", "Game Layout Data", "References", "Utilities"]
+TYPE_ORDER = ["recipe", "technique", "algorithm", "game-example", "game-layout-data", "reference", "utility"]
 TYPE_TITLE = {"recipe": "Recipes", "technique": "Techniques", "algorithm": "Algorithms",
               "game-example": "Game Examples",
-              "game-layout-data": "Game Layout Data", "reference": "References"}
-NEEDS_SETTINGS = {"algorithm", "recipe"}
+              "game-layout-data": "Game Layout Data", "reference": "References", "utility": "Utilities"}
+NEEDS_SETTINGS = {"algorithm", "recipe", "utility"}
 NEEDS_LINK = {"reference"}
 
 
@@ -108,6 +108,10 @@ def main():
                     errors.append(f"{rel}: game-layout-data notes need a **Legend:** line")
                 if not data.is_dir() or not any(data.glob("*.txt")):
                     errors.append(f"{rel}: needs a folder '{path.stem}' next to it with the level .txt files")
+            if note["type"] == "utility":
+                tool = path.parent / path.stem
+                if not tool.is_dir() or not any(f.is_file() for f in tool.rglob("*")):
+                    errors.append(f"{rel}: needs a folder '{path.stem}' next to it with the tool's files")
             if note["type"] in NEEDS_SETTINGS and "**Settings:**" not in note["body"]:
                 errors.append(f"{rel}: {note['type']} notes need a **Settings:** line")
             notes.append(note)

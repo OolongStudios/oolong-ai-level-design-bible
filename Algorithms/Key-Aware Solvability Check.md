@@ -3,7 +3,7 @@ type: algorithm
 place: [dungeon, overworld]
 context: [puzzle, exploration]
 aliases: [Solvability Check, Key BFS, Softlock Check]
-combos: ["[[Lock-and-Key]]", "[[Graph Grammar]]", "[[The Legend of Zelda - Dungeon Graphs (VGLC)]]", "[[Zelda - A Link to the Past - Dungeon Graphs (VGLC)]]"]
+combos: ["[[Lock-and-Key]]", "[[Graph Grammar]]", "[[Softlock Checker]]", "[[The Legend of Zelda - Dungeon Graphs (VGLC)]]", "[[Zelda - A Link to the Past - Dungeon Graphs (VGLC)]]"]
 ---
 Search every reachable state of (room, keys held) to prove the goal can always be reached.
 **Use:** any layout with locks, keys, switches or consumable keys
