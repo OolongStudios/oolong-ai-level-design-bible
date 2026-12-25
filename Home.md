@@ -2,7 +2,7 @@
 
 A vocabulary of named level design terms (algorithms, techniques, game examples, game layout data, references) for AIs that build levels, world maps, dungeons and so on. The AI already knows most of these terms. Each note pins down what the term means and which settings to use, so the AI applies the real method and doesn't improvise.
 
-Engine-agnostic.
+Engine-agnostic. Siblings: the [Oolong AI Game Design Tech Stack Bible](https://github.com/OolongStudios/oolong-ai-game-design-tech-stack-bible) (what a game is built with) and the [Oolong AI Game Feel & Systems Bible](https://github.com/OolongStudios/oolong-ai-game-feel-systems-bible) (why it is fun).
 
 ## Online
 
